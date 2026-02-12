@@ -1,3 +1,9 @@
+# --- Remark ---
+This is a group project from the course Concepts and Models of Knowledge Engineering at the University of Vienna.
+I, Enis Settouf, was one of five contributors to this project.
+
+
+
 # CMKE Group 9 Project Implementation
 # Smart Bicycle City Vienna – QA Application
 
