@@ -1,0 +1,1651 @@
+{
+  "metadata": {
+    "dataset": "Vienna Bicycle Service Facilities",
+    "description": "# Vienna Bicycle Service Facilities. This dataset contains locations of active bicycle service facilities in Vienna. Includes: Air pumps, service stations with tools, and inner tube vending machines.",
+    "total_locations": 163,
+    "facility_types_distribution": {
+      "Bicycle service station with tools": 130,
+      "Air pump": 19,
+      "Inner tube vending machine": 14
+    },
+    "search_keyword": [
+      "bike service vienna",
+      "air pump bike",
+      "bicycle repair station",
+      "bicycle maintenance",
+      "inner tube vending"
+    ]
+  },
+  "service_facilities": [
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Bruno-Kreisky-Park",
+      "postal_code": 1050,
+      "point_geometry_wkt": [
+        16.34392428233135,
+        48.18843230893906
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "BMK",
+      "address": "Radetzkystraße 2",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.386179435495333,
+        48.21108347366616
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Radlobby",
+      "address": "Herrmannpark",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.386324384291616,
+        48.21208311512742
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "N/A",
+      "address": "Vollbadgasse 2",
+      "postal_code": 1170,
+      "point_geometry_wkt": [
+        16.301992380067627,
+        48.22829890594353
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Radbande",
+      "address": "Emilie-Flöge-Weg 4",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.38450121324226,
+        48.18147626959972
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Mobilitätsagentur Wien",
+      "address": "Große Sperlgasse 4",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.378235913120733,
+        48.21652056946992
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ÖAMTC",
+      "address": "Baumgasse 131",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.41278178882005,
+        48.18851762987687
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ÖAMTC",
+      "address": "Hadikgasse 192",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.278188499295545,
+        48.19255144329363
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ÖAMTC",
+      "address": "Bahnhof Vösendorf/Siebenhirten",
+      "postal_code": 2334,
+      "point_geometry_wkt": [
+        16.31944641221584,
+        48.12574696929981
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Amerlingstraße 6",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.35135591268365,
+        48.19701316962625
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Ceija-Stojka-Platz/Mentergasse",
+      "postal_code": 1070,
+      "point_geometry_wkt": [
+        16.342132811918745,
+        48.207754769422905
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Nordbergbrücke beim Bahnhof Spittelau",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.35890411293398,
+        48.23388336976179
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Europaplatz beim Westbahnhof",
+      "postal_code": 1150,
+      "point_geometry_wkt": [
+        16.338214912007054,
+        48.197310270077814
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WU Wien",
+      "address": "bei der Fahrradgarage des LC: Library & Learning C",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.40888786506885,
+        48.213209383542555
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "MA 28 – Straßenverwaltung und Straßenbau",
+      "address": "Karlsplatz 14",
+      "postal_code": 1040,
+      "point_geometry_wkt": [
+        16.36850471887076,
+        48.199435563033
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "MA 28 – Straßenverwaltung und Straßenbau",
+      "address": "Praterstern ggü. Heinestraße 42",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.39017678764618,
+        48.21820730460448
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Marschallplatz",
+      "postal_code": 1120,
+      "point_geometry_wkt": [
+        16.30334930578765,
+        48.165519171872134
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Absberggasse 53",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.386297001826872,
+        48.1671431521736
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Arthaberplatz",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.371578119478723,
+        48.1734745886442
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Kundratstraße 4",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.355094403158,
+        48.17620076287764
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Bruno-Pittermann-Platz",
+      "postal_code": 1120,
+      "point_geometry_wkt": [
+        16.333923723065123,
+        48.184210445482435
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "DR Bike",
+      "address": "Wangari-Maathai-Platz",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.507885698310485,
+        48.22519640771464
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Wienobil/Wiener Linien",
+      "address": "Herzgasse 1",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.36748881454976,
+        48.18119410291793
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Wienobil/Wiener Linien",
+      "address": "Wulzendorfstrasse 89",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.474947482583836,
+        48.21334398062975
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Wienobil/Wiener Linien",
+      "address": "Otto-Probst-Straße 20",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.348411174959306,
+        48.154319308363874
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Wienobil/Wiener Linien",
+      "address": "Vernholzgasse 20",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.45323742965753,
+        48.229080719368824
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "U-Bahn Station Hausfeldstraße",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.486537841412353,
+        48.23361563431904
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Wiener Rotes Kreuz",
+      "address": "Engerthstraße 154A",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.397662387259754,
+        48.22877585112664
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Fahrradwerkstatt Flickschuh",
+      "address": "Hetzendorfer Straße 81",
+      "postal_code": 1120,
+      "point_geometry_wkt": [
+        16.308325512704936,
+        48.16725616959814
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "IG Fahrrad",
+      "address": "Westbahnstraße 28",
+      "postal_code": 1070,
+      "point_geometry_wkt": [
+        16.34431731187442,
+        48.201939170041726
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "25hours Hotel",
+      "address": "Lerchenfelder Straße 1 beim Hoteleingang",
+      "postal_code": 1070,
+      "point_geometry_wkt": [
+        16.35466851210838,
+        48.206627670076806
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "BMK",
+      "address": "Stubenbastei/Zedlitzgasse",
+      "postal_code": 1010,
+      "point_geometry_wkt": [
+        16.378402112760103,
+        48.20693986974367
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Cooperative Fahrrad",
+      "address": "Gumpendorfer Straße 111",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.347039039768077,
+        48.191038643622576
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Donauzentrum",
+      "address": "Donauzentrum beim Eingang zum Ärztezentrum bei den",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.435607812900216,
+        48.241446869937185
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Heavy Pedals",
+      "address": "Am Hundsturm 1",
+      "postal_code": 1050,
+      "point_geometry_wkt": [
+        16.34683653523066,
+        48.187398388500625
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Simmeringer Platz 1",
+      "postal_code": 1110,
+      "point_geometry_wkt": [
+        16.42085781297355,
+        48.169492969805226
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Auhof Center",
+      "address": "B1, Eingang Hadersdorf ins Auhof Center",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.21659716277674,
+        48.20872439235713
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "2rad-shop Gerhardt",
+      "address": "Langobardenstraße 19",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.454190813219302,
+        48.22495876967906
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Bikers",
+      "address": "Spittelauer Lände 12",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.361007912829443,
+        48.2347994700591
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Cooperative Fahrrad",
+      "address": "Gumpendorfer Straße 111",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.346876765081138,
+        48.19098817081506
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Fahrrad Trappl",
+      "address": "Leystraße 75",
+      "postal_code": 1200,
+      "point_geometry_wkt": [
+        16.38398011211764,
+        48.237589269791
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Radbande",
+      "address": "Ilgplatz 2",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.40465541207557,
+        48.219432469782504
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Heavy Pedals",
+      "address": "Am Hundsturm 1",
+      "postal_code": 1050,
+      "point_geometry_wkt": [
+        16.346706289613465,
+        48.18739076708126
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "RLS-Sport",
+      "address": "Josef-Palme-Platz 2",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.2126187118051,
+        48.20906347004463
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Sator Bike-Shop",
+      "address": "Brandgasse an der Ecke zur Böcklinstraße 104",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.404138612569366,
+        48.203142269864436
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Lassallestraße 9b",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.39999146477783,
+        48.22328921490281
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Wallensteinplatz",
+      "postal_code": 1200,
+      "point_geometry_wkt": [
+        16.371429253386204,
+        48.22988639092358
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ÖH Universität Wien",
+      "address": "Altes AKH, Hof 2",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.353007211923934,
+        48.216873169335265
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ARBÖ",
+      "address": "Kefergasse 3",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.277498709561222,
+        48.19331293199385
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Wildgarten-Team",
+      "address": "Leonore-Brecher-Weg 9",
+      "postal_code": 1120,
+      "point_geometry_wkt": [
+        16.29444601213329,
+        48.15853876952847
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Radlobby",
+      "address": "Lichtenauergasse 4",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.388229612795204,
+        48.21463616983733
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "ARBÖ",
+      "address": "Kefergasse 3",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.27767361223999,
+        48.1932999700699
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Bike Vienna",
+      "address": "Hegelgasse 19",
+      "postal_code": 1010,
+      "point_geometry_wkt": [
+        16.37433831234721,
+        48.20237936954479
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Radsport Nussdorf Donau Fritzi",
+      "address": "Donauradweg auf Höhe Heiligenstädterstraße 180",
+      "postal_code": 1190,
+      "point_geometry_wkt": [
+        16.367030012246598,
+        48.263530069825705
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Lenkerbande",
+      "address": "Ybbsstraße 26",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.399820512856845,
+        48.22179906939584
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Bergggasse 40",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.36629800154278,
+        48.21913071149403
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Bikestore Fahrrad-Servicecenter",
+      "address": "Erzherzog-Karl Straße 14",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.432755812387747,
+        48.238071269791696
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Glockengasse 25",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.382577106325318,
+        48.219500907696116
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Gymnasiumstraße 85",
+      "postal_code": 1190,
+      "point_geometry_wkt": [
+        16.34874553270433,
+        48.23660978580497
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "MA 49 - Klima, Forst- und Landwirtschaftsbetrieb",
+      "address": "Dechantweg beim Nationalparkhaus Lobau",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.468359713054493,
+        48.19428337008936
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Reschgasse 20",
+      "postal_code": 1120,
+      "point_geometry_wkt": [
+        16.330993882739136,
+        48.18023746736818
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Innerer Währinger Gürtel bei der U6-Station Währin",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.349755411952984,
+        48.225479169955214
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Fachbuchhandlung des ÖGB Verlags",
+      "address": "Rathausstraße 21",
+      "postal_code": 1010,
+      "point_geometry_wkt": [
+        16.35707551274985,
+        48.21407306996178
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Traisengasse 6",
+      "postal_code": 1200,
+      "point_geometry_wkt": [
+        16.38480199535829,
+        48.23407160346001
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ARBÖ",
+      "address": "Innstraße 31",
+      "postal_code": 1200,
+      "point_geometry_wkt": [
+        16.3937339997059,
+        48.2343687785843
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Franklinstraße 19",
+      "postal_code": 1210,
+      "point_geometry_wkt": [
+        16.399983367471066,
+        48.25572213268569
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Marco-Polo-Promenade",
+      "postal_code": 1210,
+      "point_geometry_wkt": [
+        16.41057198500499,
+        48.277909021408185
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Kürschnergasse / Else-Feldmann-Promenade ",
+      "postal_code": 1210,
+      "point_geometry_wkt": [
+        16.447497257667862,
+        48.27145894312497
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Margaretengürtel 118",
+      "postal_code": 1050,
+      "point_geometry_wkt": [
+        16.34584213331037,
+        48.18388211932381
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Wiener Rotes Kreuz",
+      "address": "Nottendorfer Gasse 21",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.4110681285255,
+        48.19053451211181
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Wiener Rotes Kreuz",
+      "address": "Karl-Schäfer-Straße 8",
+      "postal_code": 1210,
+      "point_geometry_wkt": [
+        16.40239664372357,
+        48.26715200193625
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Markgraf-Rüdiger-Straße",
+      "postal_code": 1150,
+      "point_geometry_wkt": [
+        16.32979107676801,
+        48.20273020061724
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Aumannplatz",
+      "postal_code": 1180,
+      "point_geometry_wkt": [
+        16.335057421782693,
+        48.228518772150736
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Maria-Jacobi-Gasse 2",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.404351358254864,
+        48.188778906756234
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Obere Bahngasse 2",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.386700994670147,
+        48.194039388374506
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Radetzkyplatz",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.39039523131737,
+        48.21055685288808
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Kundmanngasse 4",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.395745555943883,
+        48.205380158669726
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Ludwig-Zatzka-Park",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.306958695276602,
+        48.198354876814385
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Keißlergasse 18",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.26169500534552,
+        48.19810317852663
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Uni Wien",
+      "address": "Universitätsring 1",
+      "postal_code": 1010,
+      "point_geometry_wkt": [
+        16.36083061517194,
+        48.212711293697865
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ARBÖ",
+      "address": "Johann-Böhm-Platz 1",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.431597751673305,
+        48.205581985067774
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Messeplatz",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.40625341651267,
+        48.21746749385513
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Olympiaplatz",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.421141681086585,
+        48.21019977100683
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Praterstern / Heinestraße",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.390332257745186,
+        48.21854582375882
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Schmelzgasse 2",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.380553537261523,
+        48.21570629769937
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Ida-Margulies-Platz",
+      "postal_code": 1040,
+      "point_geometry_wkt": [
+        16.363289446518817,
+        48.195141513914706
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Gußhausstraße 14",
+      "postal_code": 1040,
+      "point_geometry_wkt": [
+        16.371677150058822,
+        48.19734252148461
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Mittersteig 23",
+      "postal_code": 1050,
+      "point_geometry_wkt": [
+        16.36156172785012,
+        48.189780287653946
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Vello",
+      "address": "Reinprechtsdorfer Straße 58",
+      "postal_code": 1050,
+      "point_geometry_wkt": [
+        16.35246743471351,
+        48.18744879448167
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Cooperative Fahrrad",
+      "address": "Gumpendorfer Straße 111",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.347039703934353,
+        48.1909423456694
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Loquaiplatz",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.349400446751623,
+        48.194625698786105
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Helene-Bauer-Platz",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.361317171039875,
+        48.1997000600271
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Kurt-Pint-Platz",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.347827305633572,
+        48.19122070726159
+      ]
+    },
+    {
+      "facility_type": "Inner tube vending machine",
+      "operator": "Radplatz",
+      "address": "Kaiserstraße 106",
+      "postal_code": 1070,
+      "point_geometry_wkt": [
+        16.339436097189186,
+        48.20826039736439
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Schottenfeldgasse 48",
+      "postal_code": 1070,
+      "point_geometry_wkt": [
+        16.343277249779238,
+        48.2020099252746
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Neubaugürtel 54",
+      "postal_code": 1070,
+      "point_geometry_wkt": [
+        16.337316845067775,
+        48.20377619901799
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Albertgasse 25",
+      "postal_code": 1080,
+      "point_geometry_wkt": [
+        16.343891636612803,
+        48.21049446077229
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Lange Gasse 66",
+      "postal_code": 1080,
+      "point_geometry_wkt": [
+        16.351196512254706,
+        48.21319404175373
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Strozzigasse 22",
+      "postal_code": 1080,
+      "point_geometry_wkt": [
+        16.349152815416513,
+        48.20761791799127
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Alser Straße 28",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.346987077250475,
+        48.21543085969267
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "U-Bahn Station Altes Landgut",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.383733642949927,
+        48.16097247680566
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Windtenstraße 2",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.354794862105525,
+        48.168518050234155
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Hlawkagasse 6",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.384619035802523,
+        48.17849747090464
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Bahnhof Geiselbergstraße",
+      "postal_code": 1110,
+      "point_geometry_wkt": [
+        16.407200509886177,
+        48.17498413771675
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Enkplatz",
+      "postal_code": 1110,
+      "point_geometry_wkt": [
+        16.413888010698248,
+        48.17590860695428
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Svetelskystraße / Sängergasse",
+      "postal_code": 1110,
+      "point_geometry_wkt": [
+        16.46653775627182,
+        48.15415065283902
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Hermesstraße 1A",
+      "postal_code": 1130,
+      "point_geometry_wkt": [
+        16.282333570780438,
+        48.16800878859268
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Hans-Moser-Park",
+      "postal_code": 1130,
+      "point_geometry_wkt": [
+        16.30246744845589,
+        48.187794064623645
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Hietzinger Kai 169",
+      "postal_code": 1130,
+      "point_geometry_wkt": [
+        16.27484746810231,
+        48.19219098189452
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Auhof Center",
+      "address": "Albert-Schweitzer-Gasse / Wolfgang-Pauli-Gasse",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.216275535558093,
+        48.20798443151937
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WBV-GPA",
+      "address": "Käthe-Dorsch-Gasse 17",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.271651218897492,
+        48.19413589328116
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Grätzloase Hustergasse",
+      "address": "Hustergasse 9",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.313066678762542,
+        48.19765468867841
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Kendlerstraße 37",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.308953732681353,
+        48.203602989212804
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "radshop.at",
+      "address": "Neubaugürtel 31",
+      "postal_code": 1150,
+      "point_geometry_wkt": [
+        16.336784206551528,
+        48.20225900252247
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Uni Wien",
+      "address": "Auf der Schmelz 6",
+      "postal_code": 1150,
+      "point_geometry_wkt": [
+        16.317783472719356,
+        48.20309575407256
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Schwendergasse 31",
+      "postal_code": 1150,
+      "point_geometry_wkt": [
+        16.32670953205005,
+        48.19098513189561
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Yppengasse 4",
+      "postal_code": 1160,
+      "point_geometry_wkt": [
+        16.335819956907127,
+        48.21396740223388
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Richard-Wagner-Platz 1",
+      "postal_code": 1160,
+      "point_geometry_wkt": [
+        16.32793023737136,
+        48.209934524160836
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "S-Bahn Station Hernals",
+      "postal_code": 1170,
+      "point_geometry_wkt": [
+        16.315309073426793,
+        48.22329521596805
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "BOKU",
+      "address": "Peter-Jordan-Straße 76",
+      "postal_code": 1190,
+      "point_geometry_wkt": [
+        16.3351281284443,
+        48.23741753536792
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "BOKU",
+      "address": "Peter-Jordan-Straße 76",
+      "postal_code": 1190,
+      "point_geometry_wkt": [
+        16.335110846327048,
+        48.23725587301678
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "U-Bahn Station Am Schöpfwerk",
+      "postal_code": 1120,
+      "point_geometry_wkt": [
+        16.32423749612637,
+        48.16144930873174
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Uni Wien",
+      "address": "Djerassiplatz 1",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.40202343109749,
+        48.190435207800135
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Erdbergstraße 202",
+      "postal_code": 1030,
+      "point_geometry_wkt": [
+        16.415144259788217,
+        48.19061713509269
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Muthgasse 24",
+      "postal_code": 1190,
+      "point_geometry_wkt": [
+        16.368041187899614,
+        48.24807382257661
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ÖAMTC",
+      "address": "Schubertring 1",
+      "postal_code": 1010,
+      "point_geometry_wkt": [
+        16.376682997428837,
+        48.203105612311184
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Maria-Tusch-Straße 7",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.498200039598153,
+        48.22481560594803
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Anton-Sattler-Gasse",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.43260416927558,
+        48.24262713858248
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Kaisermühlenstraße 26",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.449836785704868,
+        48.220487257419634
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Schüttauplatz",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.42375727823635,
+        48.22598863557476
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Pirquetgasse 10",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.484210897318405,
+        48.24047117263951
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Erlaaer Schleife",
+      "postal_code": 1230,
+      "point_geometry_wkt": [
+        16.31720873773055,
+        48.15016673348546
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Franz-Parsche-Gasse 4",
+      "postal_code": 1230,
+      "point_geometry_wkt": [
+        16.283229122936167,
+        48.13442051839056
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Porschestraße / Basler Gasse",
+      "postal_code": 1230,
+      "point_geometry_wkt": [
+        16.30993235460784,
+        48.12989938618602
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Gatterederstraße 28",
+      "postal_code": 1230,
+      "point_geometry_wkt": [
+        16.288376087862986,
+        48.14709231164318
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Ketzergasse 435",
+      "postal_code": 1230,
+      "point_geometry_wkt": [
+        16.262785318204156,
+        48.1335821058506
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Radwerkstatt",
+      "address": "Hasnerstraße 6",
+      "postal_code": 1160,
+      "point_geometry_wkt": [
+        16.336565038054506,
+        48.20757399152181
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Velo Wien",
+      "address": "Knöllgasse 50",
+      "postal_code": 1100,
+      "point_geometry_wkt": [
+        16.35382082755998,
+        48.17295301665072
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "Ciclopia",
+      "address": "Stiegengasse 20",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.35660775488808,
+        48.19901603638768
+      ]
+    },
+    {
+      "facility_type": "Air pump",
+      "operator": "MA 45 - Wiener Gewässer",
+      "address": "Rudolf-Nurejew-Promenade",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.417858968788924,
+        48.22625506902264
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Hernalser Hauptstraße 104",
+      "postal_code": 1170,
+      "point_geometry_wkt": [
+        16.32618985754919,
+        48.21972486697909
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Selzergasse 28",
+      "postal_code": 1150,
+      "point_geometry_wkt": [
+        16.323020936238006,
+        48.196795486047186
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "U-Bahn Station Ottakring",
+      "postal_code": 1160,
+      "point_geometry_wkt": [
+        16.311802631044543,
+        48.21188280722082
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Dornerplatz",
+      "postal_code": 1170,
+      "point_geometry_wkt": [
+        16.334618182678327,
+        48.221394011147524
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "U-Bahn Station Alser Straße",
+      "postal_code": 1170,
+      "point_geometry_wkt": [
+        16.341639744352968,
+        48.216984424715505
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "S-Bahn Station Oberdöbling",
+      "postal_code": 1190,
+      "point_geometry_wkt": [
+        16.344557778357494,
+        48.244512658279895
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "U-Bahn Station Jägerstraße",
+      "postal_code": 1200,
+      "point_geometry_wkt": [
+        16.370040829768012,
+        48.23511566416042
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Fultonstraße 26",
+      "postal_code": 1210,
+      "point_geometry_wkt": [
+        16.414035983197213,
+        48.25298056806358
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Am langen Felde 35",
+      "postal_code": 1220,
+      "point_geometry_wkt": [
+        16.450460166463692,
+        48.250312066301284
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WUK",
+      "address": "Währinger Straße 59",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.3508017243237,
+        48.222819898262216
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Die Flickerei",
+      "address": "Turmburggasse 1",
+      "postal_code": 1060,
+      "point_geometry_wkt": [
+        16.353345681740297,
+        48.191951647276014
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Bike Kitchen",
+      "address": "Goldschlagstraße 8",
+      "postal_code": 1150,
+      "point_geometry_wkt": [
+        16.336361543988502,
+        48.19924726168519
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Church of Bikes",
+      "address": "Nußdorfer Straße 82",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.35478826960201,
+        48.229469743527325
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Die Absteige",
+      "address": "Ybbsstraße 26",
+      "postal_code": 1020,
+      "point_geometry_wkt": [
+        16.399911775397015,
+        48.22175341789039
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ARBÖ",
+      "address": "Kefergasse 3",
+      "postal_code": 1140,
+      "point_geometry_wkt": [
+        16.277519334489508,
+        48.19317859423471
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "WienMobil/Wiener Linien",
+      "address": "Althanstraße 1-3",
+      "postal_code": 1090,
+      "point_geometry_wkt": [
+        16.36027370534532,
+        48.22610730764115
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "N/A",
+      "address": "Scherbangasse 15",
+      "postal_code": 1230,
+      "point_geometry_wkt": [
+        16.292573898292098,
+        48.15031509014983
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Pfarre Franz von Sales ",
+      "address": "Krottenbachstraße 120, Kirchenvorplatz",
+      "postal_code": 1190,
+      "point_geometry_wkt": [
+        16.320723557476594,
+        48.24400692483628
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Einkaufszentrum Q19",
+      "address": "Kreilplatz 1",
+      "postal_code": 1190,
+      "point_geometry_wkt": [
+        16.368082499965464,
+        48.25427565726155
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "ARBÖ",
+      "address": "Brünner Straße ggü. 57D ",
+      "postal_code": 1210,
+      "point_geometry_wkt": [
+        16.403729076866757,
+        48.267380694136314
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Österreichische Nationalbibliothek ",
+      "address": "Augustingerhof",
+      "postal_code": 1010,
+      "point_geometry_wkt": [
+        16.36728178888127,
+        48.20580145751271
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Universität Wien ",
+      "address": "Schottenbastei 10 ",
+      "postal_code": 1010,
+      "point_geometry_wkt": [
+        16.36459503818282,
+        48.21396936241223
+      ]
+    },
+    {
+      "facility_type": "Bicycle service station with tools",
+      "operator": "Universität Wien ",
+      "address": "Rathausstraße 24 / Ecke Universitätsstraße ",
+      "postal_code": 1010,
+      "point_geometry_wkt": [
+        16.35750356175146,
+        48.21419516665271
+      ]
+    }
+  ]
+}

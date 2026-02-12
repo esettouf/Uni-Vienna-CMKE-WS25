@@ -1,0 +1,153 @@
+{
+    "last_updated": 1768735937,
+    "ttl": 60,
+    "version": "2.3",
+    "data": {
+        "stations": [
+            {
+                "station_id": "68577704",
+                "name": "Julius-Raab-Platz",
+                "short_name": "32000",
+                "lat": 48.211544,
+                "lon": 16.382374,
+                "region_id": "at:49:748",
+                "capacity": 17
+            },
+            {
+                "station_id": "68577989",
+                "name": "Hoher Markt",
+                "short_name": "32001",
+                "lat": 48.210666,
+                "lon": 16.372983,
+                "region_id": "at:49:748",
+                "capacity": 25
+            },
+            {
+                "station_id": "68578292",
+                "name": "Oper",
+                "short_name": "32002",
+                "lat": 48.202683,
+                "lon": 16.369702,
+                "region_id": "at:49:748",
+                "capacity": 21
+            },
+            {
+                "station_id": "68578979",
+                "name": "Volksgarten",
+                "short_name": "32003",
+                "lat": 48.206516,
+                "lon": 16.3604,
+                "region_id": "at:49:748",
+                "capacity": 15
+            },
+            {
+                "station_id": "68579304",
+                "name": "Stephansplatz U",
+                "short_name": "32062",
+                "lat": 48.207836,
+                "lon": 16.372111,
+                "region_id": "at:49:748",
+                "capacity": 22
+            },
+            {
+                "station_id": "68579972",
+                "name": "Taborstraße U",
+                "short_name": "32004",
+                "lat": 48.219522,
+                "lon": 16.382218,
+                "region_id": "at:49:748",
+                "capacity": 23
+            },
+            {
+                "station_id": "68580182",
+                "name": "WU-Campus / Südportalstraße ",
+                "short_name": "32005",
+                "lat": 48.212856,
+                "lon": 16.407665,
+                "region_id": "at:49:748",
+                "capacity": 35
+            },
+            {
+                "station_id": "68580955",
+                "name": "Erdberg U",
+                "short_name": "32008",
+                "lat": 48.190465,
+                "lon": 16.415318,
+                "region_id": "at:49:748",
+                "capacity": 36
+            },
+            {
+                "station_id": "68581183",
+                "name": "Media Quarter Marx",
+                "short_name": "32009",
+                "lat": 48.188763,
+                "lon": 16.404503,
+                "region_id": "at:49:748",
+                "capacity": 24
+            },
+            {
+                "station_id": "68582032",
+                "name": "Rennweg S",
+                "short_name": "32010",
+                "lat": 48.194261,
+                "lon": 16.386578,
+                "region_id": "at:49:748",
+                "capacity": 9
+            },
+            {
+                "station_id": "68582393",
+                "name": "Rochusmarkt",
+                "short_name": "32011",
+                "lat": 48.203416,
+                "lon": 16.389789,
+                "region_id": "at:49:748",
+                "capacity": 16
+            },
+            {
+                "station_id": "68582598",
+                "name": "Schwarzenbergplatz",
+                "short_name": "32012",
+                "lat": 48.198852,
+                "lon": 16.376962,
+                "region_id": "at:49:748",
+                "capacity": 20
+            },
+            {
+                "station_id": "68582758",
+                "name": "Heumühlgasse",
+                "short_name": "32013",
+                "lat": 48.195304,
+                "lon": 16.363308,
+                "region_id": "at:49:748",
+                "capacity": 18
+            },
+            {
+                "station_id": "68583064",
+                "name": "Margaretengürtel U",
+                "short_name": "32014",
+                "lat": 48.188489,
+                "lon": 16.343992,
+                "region_id": "at:49:748",
+                "capacity": 30
+            },
+            {
+                "station_id": "68583190",
+                "name": "Mittersteig",
+                "short_name": "32015",
+                "lat": 48.189735,
+                "lon": 16.361331,
+                "region_id": "at:49:748",
+                "capacity": 23
+            },
+            {
+                "station_id": "68583368",
+                "name": "Ceija-Stojka-Platz",
+                "short_name": "32016",
+                "lat": 48.207702,
+                "lon": 16.342199,
+                "region_id": "at:49:748",
+                "capacity": 11
+            }            
+        ]
+    }
+}

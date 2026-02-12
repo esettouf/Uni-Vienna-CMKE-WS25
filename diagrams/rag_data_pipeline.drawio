@@ -1,0 +1,96 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 OPR/124.0.0.0" version="29.2.7">
+  <diagram name="Page-1" id="eiU4KT0ZLZBOdqsSfXPo">
+    <mxGraphModel dx="1263" dy="769" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-9" edge="1" parent="1" source="oWRuFxkH8-fzXGeiDfzp-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="oWRuFxkH8-fzXGeiDfzp-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-14" connectable="0" parent="oWRuFxkH8-fzXGeiDfzp-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Chunking using&lt;br&gt;LangChain" vertex="1">
+          <mxGeometry relative="1" x="0.2974" y="5" as="geometry">
+            <mxPoint x="-14" y="25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-4" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.document;" value="External Knowledge" vertex="1">
+          <mxGeometry height="78" width="57" x="30" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="LangChain Embedding model" vertex="1">
+          <mxGeometry height="60" width="120" x="368" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-8" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.document;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Map of Vienna&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="29.23" x="189.26999999999998" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-11" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.document;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Bicycle Stations&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="29.23" x="228.5" y="371" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-13" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=top;verticalAlign=bottom;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.document;labelPosition=center;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Letter of Mayor of Vienna on Bicycle Infrastructure&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="29.23" x="228.5" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-26" edge="1" parent="1" source="oWRuFxkH8-fzXGeiDfzp-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="oWRuFxkH8-fzXGeiDfzp-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-15" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.document;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;Tool Stations&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="29.23" x="264.89" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="648" y="362" as="sourcePoint" />
+            <mxPoint x="648" y="242" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="648" y="362" as="sourcePoint" />
+            <mxPoint x="588" y="422" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="648" y="362" as="sourcePoint" />
+            <mxPoint x="768" y="362" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="&lt;span style=&quot;color: rgb(189, 199, 212); font-size: 7px; text-wrap-mode: nowrap;&quot;&gt;Letter of Mayor of Vienna on Bicycle Infrastructure&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="608" y="202" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="&lt;span style=&quot;color: rgb(189, 199, 212); font-family: Helvetica; font-size: 7px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Tool Stations&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="608" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="&lt;span style=&quot;color: rgb(189, 199, 212); font-family: Helvetica; font-size: 7px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Map of Vienna&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="678" y="391" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-30" edge="1" parent="1" source="oWRuFxkH8-fzXGeiDfzp-7" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="oWRuFxkH8-fzXGeiDfzp-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="528" y="322" as="sourcePoint" />
+            <mxPoint x="578" y="272" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-31" edge="1" parent="1" source="oWRuFxkH8-fzXGeiDfzp-7" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="oWRuFxkH8-fzXGeiDfzp-23" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="488" y="351" as="sourcePoint" />
+            <mxPoint x="538" y="301" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-32" edge="1" parent="1" source="oWRuFxkH8-fzXGeiDfzp-7" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="oWRuFxkH8-fzXGeiDfzp-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="538" y="352" as="sourcePoint" />
+            <mxPoint x="588" y="302" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-33" edge="1" parent="1" source="oWRuFxkH8-fzXGeiDfzp-7" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="oWRuFxkH8-fzXGeiDfzp-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="548" y="372" as="sourcePoint" />
+            <mxPoint x="598" y="322" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-34" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="&lt;span style=&quot;color: rgb(189, 199, 212); font-size: 7px; text-wrap-mode: nowrap;&quot;&gt;Bicycle Stations&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="668" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="oWRuFxkH8-fzXGeiDfzp-39" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="ChromaDB Vector Storage" vertex="1">
+          <mxGeometry height="302" width="250" x="528" y="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

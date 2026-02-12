@@ -1,0 +1,16 @@
+jq==1.10.0
+chromadb
+langchain
+langchain-ollama
+langchain-chroma
+langchain-core
+langchain-community
+langchain-unstructured
+unstructured-client
+unstructured
+unstructured[pdf]
+python-magic
+langchain-text-splitters
+fastapi
+uvicorn
+requests

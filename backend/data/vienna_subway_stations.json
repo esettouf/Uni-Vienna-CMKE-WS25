@@ -1,0 +1,1333 @@
+{
+  "metadata": {
+    "dataset": "Vienna Subway (U-Bahn) Stations",
+    "description": "Vienna U-Bahn stations with locations, line assignments, and opening dates",
+    "total_stations": 98,
+    "lines_distribution": {
+      "U1": 23,
+      "U6": 22,
+      "U3": 20,
+      "U4": 17,
+      "U2": 16
+    },
+    "opening_years_range": {
+      "first_opening": 1973,
+      "latest_opening": 2017,
+      "all_years": [
+        1973,
+        1976,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1989,
+        1991,
+        1993,
+        1994,
+        1995,
+        1996,
+        1998,
+        2000,
+        2006,
+        2008,
+        2010,
+        2013,
+        2017
+      ]
+    },
+    "transport_system": "Wiener Linien U-Bahn",
+    "lines_explained": {
+      "1": "U1: Oberlaa - Leopoldau",
+      "2": "U2: Seestadt - Karlsplatz",
+      "3": "U3: Ottakring - Simmering",
+      "4": "U4: Hütteldorf - Heiligenstadt",
+      "5": "U5: in planning",
+      "6": "U6: Siebenhirten - Floridsdorf"
+    }
+  },
+  "search_keywords": [
+    "vienna subway stations",
+    "u-bahn wien",
+    "public transport vienna",
+    "ubahn stations",
+    "wiener linien",
+    "underground vienna"
+  ],
+  "stations": [
+    {
+      "station_name": "Am Schöpfwerk",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "4/1995"
+      },
+      "coordinates": {
+        "longitude": 16.32422969602798,
+        "latitude": 48.160715470417074
+      }
+    },
+    {
+      "station_name": "Stubentor",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "4/1991"
+      },
+      "coordinates": {
+        "longitude": 16.379130834466533,
+        "latitude": 48.20681644362203
+      }
+    },
+    {
+      "station_name": "Simmering",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "12/2000"
+      },
+      "coordinates": {
+        "longitude": 16.420700108817776,
+        "latitude": 48.169649320814905
+      }
+    },
+    {
+      "station_name": "Meidling Hauptstraße",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "10/1980"
+      },
+      "coordinates": {
+        "longitude": 16.32776466471102,
+        "latitude": 48.1836450815562
+      }
+    },
+    {
+      "station_name": "Friedensbrücke",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "5/1976"
+      },
+      "coordinates": {
+        "longitude": 16.36401150687909,
+        "latitude": 48.22776732805286
+      }
+    },
+    {
+      "station_name": "Heiligenstadt",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "5/1976"
+      },
+      "coordinates": {
+        "longitude": 16.365810680723207,
+        "latitude": 48.24845154889759
+      }
+    },
+    {
+      "station_name": "Längenfeldgasse",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.334943203304107,
+        "latitude": 48.184801602636824
+      }
+    },
+    {
+      "station_name": "Siebenhirten",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "4/1995"
+      },
+      "coordinates": {
+        "longitude": 16.309837420672512,
+        "latitude": 48.130515292464686
+      }
+    },
+    {
+      "station_name": "Jägerstraße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "5/1996"
+      },
+      "coordinates": {
+        "longitude": 16.368636719307563,
+        "latitude": 48.23521721955602
+      }
+    },
+    {
+      "station_name": "Erlaaer Straße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "4/1995"
+      },
+      "coordinates": {
+        "longitude": 16.31653095485842,
+        "latitude": 48.14192168916368
+      }
+    },
+    {
+      "station_name": "Floridsdorf",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "5/1996"
+      },
+      "coordinates": {
+        "longitude": 16.40044241975225,
+        "latitude": 48.25620481955809
+      }
+    },
+    {
+      "station_name": "Seestadt",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2013"
+      },
+      "coordinates": {
+        "longitude": 16.5084380166283,
+        "latitude": 48.226254267588395
+      }
+    },
+    {
+      "station_name": "Stadlau",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2010"
+      },
+      "coordinates": {
+        "longitude": 16.449662554080604,
+        "latitude": 48.21981744768266
+      }
+    },
+    {
+      "station_name": "Hausfeldstraße",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2013"
+      },
+      "coordinates": {
+        "longitude": 16.485772513552167,
+        "latitude": 48.23340985714509
+      }
+    },
+    {
+      "station_name": "Aspernstraße",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2010"
+      },
+      "coordinates": {
+        "longitude": 16.474871605352835,
+        "latitude": 48.22252405475093
+      }
+    },
+    {
+      "station_name": "Donauspital",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2010"
+      },
+      "coordinates": {
+        "longitude": 16.466612047693488,
+        "latitude": 48.21941919915699
+      }
+    },
+    {
+      "station_name": "Hardeggasse",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2010"
+      },
+      "coordinates": {
+        "longitude": 16.457749837890084,
+        "latitude": 48.22089616696607
+      }
+    },
+    {
+      "station_name": "Donaustadtbrücke",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2010"
+      },
+      "coordinates": {
+        "longitude": 16.440124976487237,
+        "latitude": 48.21176869205
+      }
+    },
+    {
+      "station_name": "Aspern Nord",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2013"
+      },
+      "coordinates": {
+        "longitude": 16.504493677487787,
+        "latitude": 48.234508003724855
+      }
+    },
+    {
+      "station_name": "Donaumarina",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "10/2010"
+      },
+      "coordinates": {
+        "longitude": 16.43161737278712,
+        "latitude": 48.20646511510381
+      }
+    },
+    {
+      "station_name": "Stadion",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "5/2008"
+      },
+      "coordinates": {
+        "longitude": 16.420255142129175,
+        "latitude": 48.21067149142399
+      }
+    },
+    {
+      "station_name": "Krieau",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "5/2008"
+      },
+      "coordinates": {
+        "longitude": 16.413751952536614,
+        "latitude": 48.214686360160094
+      }
+    },
+    {
+      "station_name": "Messe Prater",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "5/2008"
+      },
+      "coordinates": {
+        "longitude": 16.40496300735243,
+        "latitude": 48.2177920991859
+      }
+    },
+    {
+      "station_name": "Leopoldau",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2006"
+      },
+      "coordinates": {
+        "longitude": 16.45213943909911,
+        "latitude": 48.277517954279325
+      }
+    },
+    {
+      "station_name": "Großfeldsiedlung",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2006"
+      },
+      "coordinates": {
+        "longitude": 16.44788226351071,
+        "latitude": 48.27101085421727
+      }
+    },
+    {
+      "station_name": "Alte Donau",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/1982"
+      },
+      "coordinates": {
+        "longitude": 16.42490112322631,
+        "latitude": 48.238338073277596
+      }
+    },
+    {
+      "station_name": "Aderklaaer Straße",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2006"
+      },
+      "coordinates": {
+        "longitude": 16.45162580515354,
+        "latitude": 48.26342057247695
+      }
+    },
+    {
+      "station_name": "Nestroyplatz",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "2/1981"
+      },
+      "coordinates": {
+        "longitude": 16.385113531345453,
+        "latitude": 48.21509153754049
+      }
+    },
+    {
+      "station_name": "Rennbahnweg",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2006"
+      },
+      "coordinates": {
+        "longitude": 16.449641532145126,
+        "latitude": 48.257602942105486
+      }
+    },
+    {
+      "station_name": "Donauinsel",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/1982"
+      },
+      "coordinates": {
+        "longitude": 16.411359974039435,
+        "latitude": 48.22922776214669
+      }
+    },
+    {
+      "station_name": "Südtiroler Platz",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "8/1973"
+      },
+      "coordinates": {
+        "longitude": 16.373613023194,
+        "latitude": 48.18714599395048
+      }
+    },
+    {
+      "station_name": "Kagraner Platz",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2006"
+      },
+      "coordinates": {
+        "longitude": 16.443256410861135,
+        "latitude": 48.25022263254138
+      }
+    },
+    {
+      "station_name": "Kagran",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2006"
+      },
+      "coordinates": {
+        "longitude": 16.432858093081116,
+        "latitude": 48.24295930190643
+      }
+    },
+    {
+      "station_name": "Reumannplatz",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "2/1978"
+      },
+      "coordinates": {
+        "longitude": 16.377904938953638,
+        "latitude": 48.17499004082769
+      }
+    },
+    {
+      "station_name": "Ottakring",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "12/1998"
+      },
+      "coordinates": {
+        "longitude": 16.31136659956169,
+        "latitude": 48.211059237800995
+      }
+    },
+    {
+      "station_name": "Alaudagasse",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2017"
+      },
+      "coordinates": {
+        "longitude": 16.38236497392017,
+        "latitude": 48.15363217958508
+      }
+    },
+    {
+      "station_name": "Altes Landgut",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2017"
+      },
+      "coordinates": {
+        "longitude": 16.383229157515807,
+        "latitude": 48.161948946194094
+      }
+    },
+    {
+      "station_name": "Oberlaa",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2017"
+      },
+      "coordinates": {
+        "longitude": 16.400430088326857,
+        "latitude": 48.142191540034965
+      }
+    },
+    {
+      "station_name": "Troststraße",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2017"
+      },
+      "coordinates": {
+        "longitude": 16.38031578755346,
+        "latitude": 48.16916285407235
+      }
+    },
+    {
+      "station_name": "Neulaa",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/2017"
+      },
+      "coordinates": {
+        "longitude": 16.386554180028096,
+        "latitude": 48.14558950597011
+      }
+    },
+    {
+      "station_name": "Alser Straße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.34181513512504,
+        "latitude": 48.21677509120708
+      }
+    },
+    {
+      "station_name": "Braunschweiggasse",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "12/1981"
+      },
+      "coordinates": {
+        "longitude": 16.29580343991111,
+        "latitude": 48.18941244896155
+      }
+    },
+    {
+      "station_name": "Burggasse-Stadthalle",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.337192779881345,
+        "latitude": 48.20336517377147
+      }
+    },
+    {
+      "station_name": "Erdberg",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "12/2000"
+      },
+      "coordinates": {
+        "longitude": 16.41414043266759,
+        "latitude": 48.19142520292819
+      }
+    },
+    {
+      "station_name": "Zippererstraße",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "12/2000"
+      },
+      "coordinates": {
+        "longitude": 16.412065716116068,
+        "latitude": 48.18043933476974
+      }
+    },
+    {
+      "station_name": "Gumpendorfer Straße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.337511307399144,
+        "latitude": 48.190868070586724
+      }
+    },
+    {
+      "station_name": "Dresdner Straße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "5/1996"
+      },
+      "coordinates": {
+        "longitude": 16.38013089813038,
+        "latitude": 48.237255720637805
+      }
+    },
+    {
+      "station_name": "Herrengasse",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "4/1991"
+      },
+      "coordinates": {
+        "longitude": 16.36541231951313,
+        "latitude": 48.2093448588258
+      }
+    },
+    {
+      "station_name": "Hietzing",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "8/1981"
+      },
+      "coordinates": {
+        "longitude": 16.305030971115084,
+        "latitude": 48.18754674025782
+      }
+    },
+    {
+      "station_name": "Johnstraße",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "9/1994"
+      },
+      "coordinates": {
+        "longitude": 16.320079934769193,
+        "latitude": 48.19764232813504
+      }
+    },
+    {
+      "station_name": "Josefstädter Straße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.339161293032234,
+        "latitude": 48.211550310880774
+      }
+    },
+    {
+      "station_name": "Kaisermühlen-VIC",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/1982"
+      },
+      "coordinates": {
+        "longitude": 16.416496718597706,
+        "latitude": 48.232861934404795
+      }
+    },
+    {
+      "station_name": "Kardinal-Nagl-Platz",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "4/1991"
+      },
+      "coordinates": {
+        "longitude": 16.399882868998844,
+        "latitude": 48.19755871042182
+      }
+    },
+    {
+      "station_name": "Karlsplatz",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "8/1978"
+      },
+      "coordinates": {
+        "longitude": 16.36867934558128,
+        "latitude": 48.200461996844126
+      }
+    },
+    {
+      "station_name": "Keplerplatz",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "2/1978"
+      },
+      "coordinates": {
+        "longitude": 16.376183520625883,
+        "latitude": 48.17919217921554
+      }
+    },
+    {
+      "station_name": "Kettenbrückengasse",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "10/1980"
+      },
+      "coordinates": {
+        "longitude": 16.35797640508108,
+        "latitude": 48.19661502656066
+      }
+    },
+    {
+      "station_name": "Neubaugasse",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "9/1993"
+      },
+      "coordinates": {
+        "longitude": 16.35227499531417,
+        "latitude": 48.199172593565066
+      }
+    },
+    {
+      "station_name": "Landstraße / Wien Mitte (ÖBB)",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "4/1991"
+      },
+      "coordinates": {
+        "longitude": 16.383915705123528,
+        "latitude": 48.206301106198175
+      }
+    },
+    {
+      "station_name": "Michelbeuern-AKH",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.344276880556464,
+        "latitude": 48.22128120962505
+      }
+    },
+    {
+      "station_name": "Niederhofstraße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "4/1995"
+      },
+      "coordinates": {
+        "longitude": 16.331180018260543,
+        "latitude": 48.180776337498706
+      }
+    },
+    {
+      "station_name": "Nußdorfer Straße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.352435610046605,
+        "latitude": 48.23132354901069
+      }
+    },
+    {
+      "station_name": "Ober Sankt Veit",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "12/1981"
+      },
+      "coordinates": {
+        "longitude": 16.27620579598826,
+        "latitude": 48.19223962928463
+      }
+    },
+    {
+      "station_name": "Perfektastraße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "4/1995"
+      },
+      "coordinates": {
+        "longitude": 16.313447272314637,
+        "latitude": 48.13688616657522
+      }
+    },
+    {
+      "station_name": "Philadelphiabrücke bzw. Meidling (ÖBB)",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "4/1995"
+      },
+      "coordinates": {
+        "longitude": 16.331496015234872,
+        "latitude": 48.17420185879979
+      }
+    },
+    {
+      "station_name": "Pilgramgasse",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "10/1980"
+      },
+      "coordinates": {
+        "longitude": 16.35424098481874,
+        "latitude": 48.192031391337984
+      }
+    },
+    {
+      "station_name": "Hütteldorfer Straße",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "12/1998"
+      },
+      "coordinates": {
+        "longitude": 16.31139383583383,
+        "latitude": 48.19979667965817
+      }
+    },
+    {
+      "station_name": "Praterstern bzw. Wien Nord (ÖBB)",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/1982"
+      },
+      "coordinates": {
+        "longitude": 16.39138171505573,
+        "latitude": 48.21887138992034
+      }
+    },
+    {
+      "station_name": "Spittelau",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "5/1976"
+      },
+      "coordinates": {
+        "longitude": 16.35843331714901,
+        "latitude": 48.23563136628197
+      }
+    },
+    {
+      "station_name": "Rochusgasse",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "4/1991"
+      },
+      "coordinates": {
+        "longitude": 16.392253706228583,
+        "latitude": 48.20208534987997
+      }
+    },
+    {
+      "station_name": "Roßauer Lände",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "4/1978"
+      },
+      "coordinates": {
+        "longitude": 16.367568553782057,
+        "latitude": 48.22225645972458
+      }
+    },
+    {
+      "station_name": "Schottenring",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "4/1978"
+      },
+      "coordinates": {
+        "longitude": 16.37124487580169,
+        "latitude": 48.217146181424624
+      }
+    },
+    {
+      "station_name": "Schwedenplatz",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "11/1979"
+      },
+      "coordinates": {
+        "longitude": 16.378366059384557,
+        "latitude": 48.21180580312776
+      }
+    },
+    {
+      "station_name": "Schlachthausgasse",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "4/1991"
+      },
+      "coordinates": {
+        "longitude": 16.406748617002524,
+        "latitude": 48.194414105976065
+      }
+    },
+    {
+      "station_name": "Schweglerstraße",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "9/1994"
+      },
+      "coordinates": {
+        "longitude": 16.32851857602606,
+        "latitude": 48.197800901190824
+      }
+    },
+    {
+      "station_name": "Stadtpark",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "8/1978"
+      },
+      "coordinates": {
+        "longitude": 16.379578354112613,
+        "latitude": 48.20280866749231
+      }
+    },
+    {
+      "station_name": "Kendlerstraße",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "12/1998"
+      },
+      "coordinates": {
+        "longitude": 16.309147315344163,
+        "latitude": 48.20454027022625
+      }
+    },
+    {
+      "station_name": "Stephansplatz",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "11/1979"
+      },
+      "coordinates": {
+        "longitude": 16.371530498569125,
+        "latitude": 48.208046922660486
+      }
+    },
+    {
+      "station_name": "Taubstummengasse",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "8/1973"
+      },
+      "coordinates": {
+        "longitude": 16.37034094065456,
+        "latitude": 48.19391616525129
+      }
+    },
+    {
+      "station_name": "Thaliastraße",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.33801541007708,
+        "latitude": 48.2078010575292
+      }
+    },
+    {
+      "station_name": "Tscherttegasse",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "4/1995"
+      },
+      "coordinates": {
+        "longitude": 16.327668661472266,
+        "latitude": 48.164859778558295
+      }
+    },
+    {
+      "station_name": "Unter Sankt Veit",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "12/1981"
+      },
+      "coordinates": {
+        "longitude": 16.28594827339097,
+        "latitude": 48.19112795160402
+      }
+    },
+    {
+      "station_name": "Volkstheater",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "4/1991"
+      },
+      "coordinates": {
+        "longitude": 16.358260023090885,
+        "latitude": 48.20491574672313
+      }
+    },
+    {
+      "station_name": "Vorgartenstraße",
+      "subway_line": {
+        "line_name": "U1"
+      },
+      "opening_info": {
+        "opening_date": "9/1982"
+      },
+      "coordinates": {
+        "longitude": 16.401076446122666,
+        "latitude": 48.22362935577191
+      }
+    },
+    {
+      "station_name": "Westbahnhof",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "9/1993"
+      },
+      "coordinates": {
+        "longitude": 16.33960156193445,
+        "latitude": 48.19583834386824
+      }
+    },
+    {
+      "station_name": "Alterlaa",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "4/1995"
+      },
+      "coordinates": {
+        "longitude": 16.316875813526586,
+        "latitude": 48.15072751364064
+      }
+    },
+    {
+      "station_name": "Währinger Straße-Volksoper",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "10/1989"
+      },
+      "coordinates": {
+        "longitude": 16.34949995659498,
+        "latitude": 48.22558692759974
+      }
+    },
+    {
+      "station_name": "Rathaus",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "8/1980"
+      },
+      "coordinates": {
+        "longitude": 16.355323673535885,
+        "latitude": 48.21027621158192
+      }
+    },
+    {
+      "station_name": "Museumsquartier",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "8/1980"
+      },
+      "coordinates": {
+        "longitude": 16.36134464964756,
+        "latitude": 48.20257260982384
+      }
+    },
+    {
+      "station_name": "Zieglergasse",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "9/1993"
+      },
+      "coordinates": {
+        "longitude": 16.34598010394469,
+        "latitude": 48.19708045955753
+      }
+    },
+    {
+      "station_name": "Schottentor",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "8/1980"
+      },
+      "coordinates": {
+        "longitude": 16.361836064957437,
+        "latitude": 48.21452665970639
+      }
+    },
+    {
+      "station_name": "Neue Donau",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "5/1996"
+      },
+      "coordinates": {
+        "longitude": 16.394834328317106,
+        "latitude": 48.24640585137024
+      }
+    },
+    {
+      "station_name": "Handelskai",
+      "subway_line": {
+        "line_name": "U6"
+      },
+      "opening_info": {
+        "opening_date": "5/1996"
+      },
+      "coordinates": {
+        "longitude": 16.385702780441864,
+        "latitude": 48.24186062431748
+      }
+    },
+    {
+      "station_name": "Gasometer",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "12/2000"
+      },
+      "coordinates": {
+        "longitude": 16.417467008017656,
+        "latitude": 48.18514310391948
+      }
+    },
+    {
+      "station_name": "Enkplatz",
+      "subway_line": {
+        "line_name": "U3"
+      },
+      "opening_info": {
+        "opening_date": "12/2000"
+      },
+      "coordinates": {
+        "longitude": 16.414796559242173,
+        "latitude": 48.17471882461465
+      }
+    },
+    {
+      "station_name": "Taborstraße",
+      "subway_line": {
+        "line_name": "U2"
+      },
+      "opening_info": {
+        "opening_date": "5/2008"
+      },
+      "coordinates": {
+        "longitude": 16.38129173772244,
+        "latitude": 48.219130401587414
+      }
+    },
+    {
+      "station_name": "Hütteldorf",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "12/1981"
+      },
+      "coordinates": {
+        "longitude": 16.260835394690446,
+        "latitude": 48.19695710325841
+      }
+    },
+    {
+      "station_name": "Margaretengürtel",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "10/1980"
+      },
+      "coordinates": {
+        "longitude": 16.342954284179257,
+        "latitude": 48.188484049408885
+      }
+    },
+    {
+      "station_name": "Schönbrunn",
+      "subway_line": {
+        "line_name": "U4"
+      },
+      "opening_info": {
+        "opening_date": "8/1981"
+      },
+      "coordinates": {
+        "longitude": 16.31895549360433,
+        "latitude": 48.18604734291811
+      }
+    }
+  ]
+}

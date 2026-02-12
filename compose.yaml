@@ -1,0 +1,58 @@
+services:
+  chroma:
+    image: chromadb/chroma:1.4.1.dev7
+    container_name: chroma
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma_data:/data
+    environment:
+      - CHROMA_PERSIST_DIRECTORY=/chroma
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports: 
+      - "11434:11434"
+    volumes: 
+      - ollama_data:/root
+
+  backend:
+    build: ./backend
+    image: backend:latest
+    container_name: backend
+    depends_on:
+      - ollama
+      - chroma
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./backend:/app
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=llama3.2:1b
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: frontend
+    depends_on:
+      - backend
+    ports:
+      - "7860:7860"
+    volumes:
+      - ./frontend:/app
+
+  data-processor:
+    build: ./data_structuring_readable
+    volumes:
+      - ./data_structuring_readable/data:/app/data
+      - ./backend/data:/app/backend/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python readable_files.py
+
+volumes:
+  chroma_data:
+  ollama_data:

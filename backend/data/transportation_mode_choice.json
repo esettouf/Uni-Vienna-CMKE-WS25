@@ -1,0 +1,895 @@
+{
+  "metadata": {
+    "dataset": "Vienna Transportation Mode Choice",
+    "description": "# Vienna Transportation Mode Choice 2023 in the whole city of Vienna. This dataset shows percentage distribution of transportation modes in Vienna from 2005-2023. nuts2: viennas state.",
+    "time_period": {
+      "start_year": 2005,
+      "end_year": 2023
+    },
+    "city": "Vienna",
+    "country": "Austria",
+    "coverage": "entire city of Vienna, all districts combined",
+    "search_keyword": [
+      "vienna transportation",
+      "modal split",
+      "bicycle usage",
+      "transportation trends"
+    ]
+  },
+  "stations": [
+    {
+      "year": 2005,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 3.0,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 28.0,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 34.0,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 1.0,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 34.0,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 31.0,
+        "motorized_private": 35.0,
+        "shared_mobility": 0.0,
+        "public_transport": 34.0
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2006,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 4.0,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 27.0,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 34.0,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.0,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 35.0,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 31.0,
+        "motorized_private": 34.0,
+        "shared_mobility": 0.0,
+        "public_transport": 35.0
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2007,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 5.0,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 28.0,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 32.0,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.0,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 35.0,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 33.0,
+        "motorized_private": 32.0,
+        "shared_mobility": 0.0,
+        "public_transport": 35.0
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2008,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 5.0,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 27.0,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 33.0,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.0,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 35.0,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 32.0,
+        "motorized_private": 33.0,
+        "shared_mobility": 0.0,
+        "public_transport": 35.0
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2009,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 5.5,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 26.6,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 32.1,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.4,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 35.4,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 32.1,
+        "motorized_private": 32.5,
+        "shared_mobility": 0.0,
+        "public_transport": 35.4
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2010,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 4.6,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 28.4,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 30.5,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.4,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 36.1,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 33.0,
+        "motorized_private": 30.9,
+        "shared_mobility": 0.0,
+        "public_transport": 36.1
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2011,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 5.6,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 28.3,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 28.5,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.4,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 37.2,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 33.9,
+        "motorized_private": 28.9,
+        "shared_mobility": 0.0,
+        "public_transport": 37.2
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2012,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 6.3,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 27.5,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 26.8,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.1,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 39.4,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 33.8,
+        "motorized_private": 26.9,
+        "shared_mobility": 0.0,
+        "public_transport": 39.4
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2013,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 6.4,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 27.0,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 27.2,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.2,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 39.2,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 33.4,
+        "motorized_private": 27.4,
+        "shared_mobility": 0.0,
+        "public_transport": 39.2
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2014,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 7.1,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 26.1,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 27.1,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.5,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 39.1,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 33.2,
+        "motorized_private": 27.6,
+        "shared_mobility": 0.0,
+        "public_transport": 39.1
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2015,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 6.8,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 27.3,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 26.7,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.2,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 38.9,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 34.1,
+        "motorized_private": 26.9,
+        "shared_mobility": 0.0,
+        "public_transport": 38.9
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2016,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 7.0,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.1,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 27.1,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 27.0,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.2,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.3,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 38.6,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 34.1,
+        "motorized_private": 27.3,
+        "shared_mobility": 0.30000000000000004,
+        "public_transport": 38.6
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2017,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 6.5,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.1,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 28.4,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 26.9,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.5,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 37.6,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 34.9,
+        "motorized_private": 27.4,
+        "shared_mobility": 0.1,
+        "public_transport": 37.6
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2018,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 6.9,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 26.3,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 28.3,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.1,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.5,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 37.8,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 33.2,
+        "motorized_private": 28.8,
+        "shared_mobility": 0.1,
+        "public_transport": 37.8
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2019,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 7.1,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 27.7,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 26.7,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.2,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.3,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 38.0,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 34.8,
+        "motorized_private": 27.0,
+        "shared_mobility": 0.2,
+        "public_transport": 38.0
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2020,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 8.6,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 37.1,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 26.9,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.5,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 26.8,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 45.7,
+        "motorized_private": 27.4,
+        "shared_mobility": 0.0,
+        "public_transport": 26.8
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2021,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 9.4,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 34.5,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 25.8,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.1,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 0.4,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 29.6,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 43.9,
+        "motorized_private": 26.2,
+        "shared_mobility": 0.1,
+        "public_transport": 29.6
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2022,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 9.0,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 35.0,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 25.0,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 1.0,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 30.0,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 44.0,
+        "motorized_private": 26.0,
+        "shared_mobility": 0.0,
+        "public_transport": 30.0
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    },
+    {
+      "year": 2023,
+      "reference_year": 2023,
+      "transportations_modes": {
+        "bicycle": {
+          "percentage": 10.0,
+          "description": "bicycle usage"
+        },
+        "bikesharing": {
+          "percentage": 0.0,
+          "description": "bike sharing usage"
+        },
+        "by_foot": {
+          "percentage": 32.0,
+          "description": "by foot or walking"
+        },
+        "car": {
+          "percentage": 25.0,
+          "description": "car usage"
+        },
+        "carsharing": {
+          "percentage": 0.0,
+          "description": "car sharing usage"
+        },
+        "motorbike": {
+          "percentage": 1.0,
+          "description": "motorbike/motorcycle/scooter usage"
+        },
+        "public_transport": {
+          "percentage": 32.0,
+          "description": "public transport (U-Bahn, Bus, Straßenbahn) usage"
+        }
+      },
+      "total_percentage": 100.0,
+      "trend_analysis": {
+        "active_mobility": 42.0,
+        "motorized_private": 26.0,
+        "shared_mobility": 0.0,
+        "public_transport": 32.0
+      },
+      "metadata": {
+        "city": "Vienna",
+        "aggregation_level": "city_total",
+        "data_coverage": "All districts combined"
+      }
+    }
+  ]
+}

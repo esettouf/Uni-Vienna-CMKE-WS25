@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "dataset": "Vienna Bicycle Parking Facilities",
+    "description": "# Vienna Bicycle Parking Facilities. This dataset contains locations of bicycle parking facilities in Vienna.",
+    "total_facilities": 13,
+    "total_parking_spaces": 108,
+    "districts_covered": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "coverage": "entire city of Vienna, all districts combined",
+    "search_keyword": [
+      "bicycle parking vienna",
+      "bikes parking facilities",
+      "fahrradabstellanlagen wien",
+      "district parking"
+    ]
+  },
+  "facilities": [
+    {
+      "district": 8,
+      "address": "Piaristengasse 54",
+      "bicycle_parking_count": 4,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.350220735143406,
+          "latitude": 48.21079464737366
+        },
+        "point_geometry_wkt": [
+          16.350220735143406,
+          48.21079464737366
+        ]
+      }
+    },
+    {
+      "district": 9,
+      "address": "Porzellangasse 44-46-48",
+      "bicycle_parking_count": 10,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.36160394349277,
+          "latitude": 48.22342992124601
+        },
+        "point_geometry_wkt": [
+          16.36160394349277,
+          48.22342992124601
+        ]
+      }
+    },
+    {
+      "district": 8,
+      "address": "Laudongasse 19",
+      "bicycle_parking_count": 8,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35024368835901,
+          "latitude": 48.213268082364394
+        },
+        "point_geometry_wkt": [
+          16.35024368835901,
+          48.213268082364394
+        ]
+      }
+    },
+    {
+      "district": 7,
+      "address": "Neustiftgasse 16",
+      "bicycle_parking_count": 8,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.3533342561711,
+          "latitude": 48.20539746150885
+        },
+        "point_geometry_wkt": [
+          16.3533342561711,
+          48.20539746150885
+        ]
+      }
+    },
+    {
+      "district": 8,
+      "address": "Uhlplatz 3",
+      "bicycle_parking_count": 8,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.340517015357765,
+          "latitude": 48.21181825236141
+        },
+        "point_geometry_wkt": [
+          16.340517015357765,
+          48.21181825236141
+        ]
+      }
+    },
+    {
+      "district": 9,
+      "address": "Nußdorfer Straße 8",
+      "bicycle_parking_count": 8,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35382383246102,
+          "latitude": 48.22324755178544
+        },
+        "point_geometry_wkt": [
+          16.35382383246102,
+          48.22324755178544
+        ]
+      }
+    },
+    {
+      "district": 9,
+      "address": "Pasteurgasse 4",
+      "bicycle_parking_count": 10,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35820809916713,
+          "latitude": 48.22176921207608
+        },
+        "point_geometry_wkt": [
+          16.35820809916713,
+          48.22176921207608
+        ]
+      }
+    },
+    {
+      "district": 10,
+      "address": "Brunnweg 8",
+      "bicycle_parking_count": 8,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.361965430733502,
+          "latitude": 48.16831010388283
+        },
+        "point_geometry_wkt": [
+          16.361965430733502,
+          48.16831010388283
+        ]
+      }
+    },
+    {
+      "district": 7,
+      "address": "Ahornergasse 4",
+      "bicycle_parking_count": 8,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.347191660207148,
+          "latitude": 48.200369841771526
+        },
+        "point_geometry_wkt": [
+          16.347191660207148,
+          48.200369841771526
+        ]
+      }
+    },
+    {
+      "district": 7,
+      "address": "Kandlgasse 15",
+      "bicycle_parking_count": 12,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.34302699158853,
+          "latitude": 48.202765240499275
+        },
+        "point_geometry_wkt": [
+          16.34302699158853,
+          48.202765240499275
+        ]
+      }
+    },
+    {
+      "district": 10,
+      "address": "Theodor-Sickel-Gasse 2",
+      "bicycle_parking_count": 10,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.392380238060202,
+          "latitude": 48.16148832136336
+        },
+        "point_geometry_wkt": [
+          16.392380238060202,
+          48.16148832136336
+        ]
+      }
+    },
+    {
+      "district": 6,
+      "address": "Otto-Bauer-Gasse 11-13",
+      "bicycle_parking_count": 8,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.34882463841143,
+          "latitude": 48.195817013812686
+        },
+        "point_geometry_wkt": [
+          16.34882463841143,
+          48.195817013812686
+        ]
+      }
+    },
+    {
+      "district": 7,
+      "address": "Neubaugürtel Höhe  32",
+      "bicycle_parking_count": 6,
+      "facility_type": {
+        "facility_type_code": 0,
+        "facility_type": "Radabstellanlage",
+        "facility_type_description": "Bicycle parking facility"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.338294245716032,
+          "latitude": 48.19997086862257
+        },
+        "point_geometry_wkt": [
+          16.338294245716032,
+          48.19997086862257
+        ]
+      }
+    }
+  ]
+}

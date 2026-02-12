@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "dataset": "Vienna's Total Bicycle Parking Spaces",
+    "description": "# Vienna Bicycle Parking Spaces 2010-2023 in the whole district of Vienna. This dataset shows the number of bicycle parking spaces in Vienna from 2010-2023. nuts2: viennas state.",
+    "coverage": "entire city of Vienna, all districts combined",
+    "search_keyword": [
+      "bicycle parking vienna",
+      "total bikes parking spaces",
+      "parking capacity wien"
+    ]
+  },
+  "yearly_data": [
+    {
+      "year": 2010,
+      "reference_year": 2023,
+      "bicycle_parking_space": 27329,
+      "growth_from_previous": null
+    },
+    {
+      "year": 2011,
+      "reference_year": 2023,
+      "bicycle_parking_space": 30161,
+      "growth_from_previous": 10.36
+    },
+    {
+      "year": 2012,
+      "reference_year": 2023,
+      "bicycle_parking_space": 31787,
+      "growth_from_previous": 5.39
+    },
+    {
+      "year": 2013,
+      "reference_year": 2023,
+      "bicycle_parking_space": 34223,
+      "growth_from_previous": 7.66
+    },
+    {
+      "year": 2014,
+      "reference_year": 2023,
+      "bicycle_parking_space": 36917,
+      "growth_from_previous": 7.87
+    },
+    {
+      "year": 2015,
+      "reference_year": 2023,
+      "bicycle_parking_space": 39298,
+      "growth_from_previous": 6.45
+    },
+    {
+      "year": 2016,
+      "reference_year": 2023,
+      "bicycle_parking_space": 41591,
+      "growth_from_previous": 5.83
+    },
+    {
+      "year": 2017,
+      "reference_year": 2023,
+      "bicycle_parking_space": 43842,
+      "growth_from_previous": 5.41
+    },
+    {
+      "year": 2018,
+      "reference_year": 2023,
+      "bicycle_parking_space": 46415,
+      "growth_from_previous": 5.87
+    },
+    {
+      "year": 2019,
+      "reference_year": 2023,
+      "bicycle_parking_space": 49101,
+      "growth_from_previous": 5.79
+    },
+    {
+      "year": 2020,
+      "reference_year": 2023,
+      "bicycle_parking_space": 50747,
+      "growth_from_previous": 3.35
+    },
+    {
+      "year": 2021,
+      "reference_year": 2023,
+      "bicycle_parking_space": 56688,
+      "growth_from_previous": 11.71
+    },
+    {
+      "year": 2022,
+      "reference_year": 2023,
+      "bicycle_parking_space": 59306,
+      "growth_from_previous": 4.62
+    },
+    {
+      "year": 2023,
+      "reference_year": 2023,
+      "bicycle_parking_space": 63076,
+      "growth_from_previous": 6.36
+    }
+  ]
+}

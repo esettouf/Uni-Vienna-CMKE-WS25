@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "dataset": "WienMobil Bike Sharing Stations",
+    "description": "# Vienna Mobile Bike Sharing Stations. This dataset  contains information about WienMobil bike sharing stations. capacity: Number of bicycle docks at the station; region_id: Region identifier.",
+    "total_stations": 16,
+    "search_keyword": [
+      "bike sharing",
+      "Wien Mobil",
+      "bicycle",
+      "sharing station"
+    ]
+  },
+  "stations": [
+    {
+      "station_id": "68577704",
+      "station_name": "Julius-Raab-Platz",
+      "station_name_short": "32000",
+      "location": {
+        "latitude": 48.211544,
+        "longitude": 16.382374
+      },
+      "capacity": 17,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Julius-Raab-Platz has 17 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.211544, 16.382374"
+    },
+    {
+      "station_id": "68577989",
+      "station_name": "Hoher Markt",
+      "station_name_short": "32001",
+      "location": {
+        "latitude": 48.210666,
+        "longitude": 16.372983
+      },
+      "capacity": 25,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Hoher Markt has 25 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.210666, 16.372983"
+    },
+    {
+      "station_id": "68578292",
+      "station_name": "Oper",
+      "station_name_short": "32002",
+      "location": {
+        "latitude": 48.202683,
+        "longitude": 16.369702
+      },
+      "capacity": 21,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Oper has 21 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.202683, 16.369702"
+    },
+    {
+      "station_id": "68578979",
+      "station_name": "Volksgarten",
+      "station_name_short": "32003",
+      "location": {
+        "latitude": 48.206516,
+        "longitude": 16.3604
+      },
+      "capacity": 15,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Volksgarten has 15 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.206516, 16.3604"
+    },
+    {
+      "station_id": "68579304",
+      "station_name": "Stephansplatz U",
+      "station_name_short": "32062",
+      "location": {
+        "latitude": 48.207836,
+        "longitude": 16.372111
+      },
+      "capacity": 22,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Stephansplatz U has 22 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.207836, 16.372111"
+    },
+    {
+      "station_id": "68579972",
+      "station_name": "Taborstraße U",
+      "station_name_short": "32004",
+      "location": {
+        "latitude": 48.219522,
+        "longitude": 16.382218
+      },
+      "capacity": 23,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Taborstraße U has 23 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.219522, 16.382218"
+    },
+    {
+      "station_id": "68580182",
+      "station_name": "WU-Campus / Südportalstraße ",
+      "station_name_short": "32005",
+      "location": {
+        "latitude": 48.212856,
+        "longitude": 16.407665
+      },
+      "capacity": 35,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station WU-Campus / Südportalstraße  has 35 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.212856, 16.407665"
+    },
+    {
+      "station_id": "68580955",
+      "station_name": "Erdberg U",
+      "station_name_short": "32008",
+      "location": {
+        "latitude": 48.190465,
+        "longitude": 16.415318
+      },
+      "capacity": 36,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Erdberg U has 36 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.190465, 16.415318"
+    },
+    {
+      "station_id": "68581183",
+      "station_name": "Media Quarter Marx",
+      "station_name_short": "32009",
+      "location": {
+        "latitude": 48.188763,
+        "longitude": 16.404503
+      },
+      "capacity": 24,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Media Quarter Marx has 24 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.188763, 16.404503"
+    },
+    {
+      "station_id": "68582032",
+      "station_name": "Rennweg S",
+      "station_name_short": "32010",
+      "location": {
+        "latitude": 48.194261,
+        "longitude": 16.386578
+      },
+      "capacity": 9,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Rennweg S has 9 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.194261, 16.386578"
+    },
+    {
+      "station_id": "68582393",
+      "station_name": "Rochusmarkt",
+      "station_name_short": "32011",
+      "location": {
+        "latitude": 48.203416,
+        "longitude": 16.389789
+      },
+      "capacity": 16,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Rochusmarkt has 16 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.203416, 16.389789"
+    },
+    {
+      "station_id": "68582598",
+      "station_name": "Schwarzenbergplatz",
+      "station_name_short": "32012",
+      "location": {
+        "latitude": 48.198852,
+        "longitude": 16.376962
+      },
+      "capacity": 20,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Schwarzenbergplatz has 20 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.198852, 16.376962"
+    },
+    {
+      "station_id": "68582758",
+      "station_name": "Heumühlgasse",
+      "station_name_short": "32013",
+      "location": {
+        "latitude": 48.195304,
+        "longitude": 16.363308
+      },
+      "capacity": 18,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Heumühlgasse has 18 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.195304, 16.363308"
+    },
+    {
+      "station_id": "68583064",
+      "station_name": "Margaretengürtel U",
+      "station_name_short": "32014",
+      "location": {
+        "latitude": 48.188489,
+        "longitude": 16.343992
+      },
+      "capacity": 30,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Margaretengürtel U has 30 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.188489, 16.343992"
+    },
+    {
+      "station_id": "68583190",
+      "station_name": "Mittersteig",
+      "station_name_short": "32015",
+      "location": {
+        "latitude": 48.189735,
+        "longitude": 16.361331
+      },
+      "capacity": 23,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Mittersteig has 23 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.189735, 16.361331"
+    },
+    {
+      "station_id": "68583368",
+      "station_name": "Ceija-Stojka-Platz",
+      "station_name_short": "32016",
+      "location": {
+        "latitude": 48.207702,
+        "longitude": 16.342199
+      },
+      "capacity": 11,
+      "region_id": "at:49:748",
+      "description": "Bike sharing station Ceija-Stojka-Platz has 11 docks.",
+      "data_type": "bike sharing station",
+      "coordinates_text": "48.207702, 16.342199"
+    }
+  ]
+}

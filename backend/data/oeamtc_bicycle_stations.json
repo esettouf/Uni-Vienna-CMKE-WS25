@@ -1,0 +1,1405 @@
+{
+  "metadata": {
+    "dataset": "ÖAMTC (Austrian automobile club) Bicycle Service Stations",
+    "description": "# ÖAMTC Bicycle Service Stations in Vienna. This dataset contains ÖAMTC (Austrian automobile club) bicycle service stations across Vienna. These stations provide tools, air pumps, and repair facilities for cyclists.",
+    "text": "Die ÖAMTC Fahrrad-Station schafft Abhilfe für kleinere technische Gebrechen am Fahrrad. Mit Aufhängevorrichtung für Fahrräder sowie Luftpumpe und Werkzeug wie Inbus- und Schraubenschlüssel bzw. Reifenheber.",
+    "total_stations": 66,
+    "geographic_coverage": "Vienna",
+    "service_type": "Bicycle repair and maintenance stations"
+  },
+  "search_keywords": [
+    "öamtc bicycle station",
+    "bicycle repair austria",
+    "fahrrad service station",
+    "bike repair öamtc",
+    "cycling service points"
+  ],
+  "stations": [
+    {
+      "station_id": "st-34572408",
+      "station_name": "Fahrrad-Station Mobilitätspark/Erdberg ",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Mobilitätspark/Erdberg "
+      },
+      "location": {
+        "address": {
+          "street": "Baumgasse 131",
+          "postal_code": "Wien"
+        },
+        "coordinates": {
+          "longitude": 16.412789,
+          "latitude": 48.18848
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-38775729",
+      "station_name": "Fahrrad-Station Wiener Neustadt Hauptbahnhof",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Wiener Neustadt Hauptbahnhof"
+      },
+      "location": {
+        "address": {
+          "street": "Wiener Neustadt Hauptbahnhof",
+          "postal_code": "2700"
+        },
+        "coordinates": {
+          "longitude": 16.232864,
+          "latitude": 47.811587
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-41667249",
+      "station_name": "Fahrrad-Station Wien-West",
+      "operator": {
+        "company": "ÖAMTC ",
+        "branch": "Fahrrad-Station Wien-West"
+      },
+      "location": {
+        "address": {
+          "street": "Hadikgasse 192",
+          "postal_code": "1140"
+        },
+        "coordinates": {
+          "longitude": 16.278327,
+          "latitude": 48.192572
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-46558169",
+      "station_name": "Fahrrad-Station Schubertring",
+      "operator": {
+        "company": "ÖAMTC ",
+        "branch": "Fahrrad-Station Schubertring"
+      },
+      "location": {
+        "address": {
+          "street": "Schubertring 1-3",
+          "postal_code": "1010"
+        },
+        "coordinates": {
+          "longitude": 16.376733,
+          "latitude": 48.203114
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58801535",
+      "station_name": "Fahrrad-Station Amerlingstraße 6 ",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Amerlingstraße 6 "
+      },
+      "location": {
+        "address": {
+          "street": "Amerlingstraße 6",
+          "postal_code": "1060"
+        },
+        "coordinates": {
+          "longitude": 16.35134,
+          "latitude": 48.196969
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58806274",
+      "station_name": "Fahrrad-Station Westbahnhof / Europaplatz 1 ",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Westbahnhof / Europaplatz 1 "
+      },
+      "location": {
+        "address": {
+          "street": "Europaplatz  1",
+          "postal_code": "1150"
+        },
+        "coordinates": {
+          "longitude": 16.33806,
+          "latitude": 48.197411
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58807700",
+      "station_name": "Fahrrad-Station Ceija-Stojka-Platz ggü. / Mentergasse 13",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Ceija-Stojka-Platz ggü. / Mentergasse 13"
+      },
+      "location": {
+        "address": {
+          "street": "Ceija-Stojka-Platz ggü. / Mentergasse 13",
+          "postal_code": "1070"
+        },
+        "coordinates": {
+          "longitude": 16.3422187,
+          "latitude": 48.2076429
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58811026",
+      "station_name": "Fahrrad-Station Spittelau / Bahnhof Spittelau, Nordbergbrücke",
+      "operator": {
+        "company": null,
+        "branch": null
+      },
+      "location": {
+        "address": {
+          "street": "Spittelau / Bahnhof Spittelau, Nordbergbrücke",
+          "postal_code": "1090"
+        },
+        "coordinates": {
+          "longitude": 16.359091,
+          "latitude": 48.23374
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58811303",
+      "station_name": "Fahrrad-Station Währinger Straße / U6",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Währinger Straße / U6"
+      },
+      "location": {
+        "address": {
+          "street": "Währinger Straße / U6",
+          "postal_code": "1180"
+        },
+        "coordinates": {
+          "longitude": 16.3499147,
+          "latitude": 48.2255288
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58813780",
+      "station_name": "Fahrrad-Station Aspern / Maria-Tusch-Straße 6  ",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Aspern / Maria-Tusch-Straße 6  "
+      },
+      "location": {
+        "address": {
+          "street": "Aspern / Maria-Tusch-Straße 6",
+          "postal_code": "1220"
+        },
+        "coordinates": {
+          "longitude": 16.4982043,
+          "latitude": 48.2247571
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58816465",
+      "station_name": "Fahrrad-Station Niederhofstraße U6 (Reschgasse)",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Niederhofstraße U6 (Reschgasse)"
+      },
+      "location": {
+        "address": {
+          "street": "Niederhofstraße U6 (Reschgasse)",
+          "postal_code": "1120"
+        },
+        "coordinates": {
+          "longitude": 16.3310366,
+          "latitude": 48.1802304
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58816854",
+      "station_name": "Fahrrad-Station Margaretengürtel U4 / Wackenroderbrücke / und Vorplatz U-Bahneingang",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Magaretengürtel U4 / Wackenroderbrücke / und Vorplatz U-Bahneingang"
+      },
+      "location": {
+        "address": {
+          "street": "Magaretengürtel U4 / Wackenroderbrücke / und Vorplatz U-Bahneingang",
+          "postal_code": "1050"
+        },
+        "coordinates": {
+          "longitude": 16.3442512,
+          "latitude": 48.188555
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58817352",
+      "station_name": "Fahrrad-Station Altes Landgut",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Altes Landgut"
+      },
+      "location": {
+        "address": {
+          "street": "Altes Landgut",
+          "postal_code": "1100"
+        },
+        "coordinates": {
+          "longitude": 16.3839315,
+          "latitude": 48.1611738
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58817482",
+      "station_name": "Fahrrad-Station Alterlaa",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstationen Alterlaa"
+      },
+      "location": {
+        "address": {
+          "street": "",
+          "postal_code": "1230"
+        },
+        "coordinates": {
+          "longitude": 16.3169909,
+          "latitude": 48.1502077
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58817649",
+      "station_name": "Fahrrad-Station Loquaiplatz",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Loquaiplatz"
+      },
+      "location": {
+        "address": {
+          "street": "Loquaiplatz",
+          "postal_code": "1060"
+        },
+        "coordinates": {
+          "longitude": 16.3494439,
+          "latitude": 48.19463
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58817798",
+      "station_name": "Fahrrad-Station Lehargasse",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Lehargasse"
+      },
+      "location": {
+        "address": {
+          "street": "Lehargasse",
+          "postal_code": "1060"
+        },
+        "coordinates": {
+          "longitude": 16.3613295,
+          "latitude": 48.1996801
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58818625",
+      "station_name": "Fahrrad-Station Albertgasse",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Albertgasse"
+      },
+      "location": {
+        "address": {
+          "street": "Albertgasse",
+          "postal_code": "1080"
+        },
+        "coordinates": {
+          "longitude": 16.3439109,
+          "latitude": 48.2104278
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58818780",
+      "station_name": "Fahrrad-Station Windtenstraße 2",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Windtenstr. 2"
+      },
+      "location": {
+        "address": {
+          "street": "Windtenstraße 2",
+          "postal_code": "1100"
+        },
+        "coordinates": {
+          "longitude": 16.354933,
+          "latitude": 48.168439
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58818912",
+      "station_name": "Fahrrad-Station Sonnwendviertel / Maria Lassningstraße 28",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Sonnwendviertel / Maria Lassningstraße 28"
+      },
+      "location": {
+        "address": {
+          "street": "Maria Lassningstraße 28",
+          "postal_code": "1100"
+        },
+        "coordinates": {
+          "longitude": 16.3858754,
+          "latitude": 48.1796102
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58819036",
+      "station_name": "Fahrrad-Station Schwendermarkt /Schwendergasse 29",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Schwendermarkt /Schwendergasse 29"
+      },
+      "location": {
+        "address": {
+          "street": "Schwendergasse 29",
+          "postal_code": "1150"
+        },
+        "coordinates": {
+          "longitude": 16.3266817,
+          "latitude": 48.1910056
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58819194",
+      "station_name": "Fahrrad-Station Richard Wagner Platz",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Richard Wagner Platz"
+      },
+      "location": {
+        "address": {
+          "street": "Richard Wagner Platz",
+          "postal_code": "1160"
+        },
+        "coordinates": {
+          "longitude": 16.3279531,
+          "latitude": 48.2099184
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58819329",
+      "station_name": "Fahrrad-Station bei WMS Yppenplatz ",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station bei WMS Yppenplatz "
+      },
+      "location": {
+        "address": {
+          "street": "Yppengasse  2",
+          "postal_code": "1160"
+        },
+        "coordinates": {
+          "longitude": 16.3356758,
+          "latitude": 48.2143828
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58820077",
+      "station_name": "Fahrrad-Station WMS Marco Polo Promenade / Kantergasse",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station WMS Marco Polo Promenade / Kantergasse"
+      },
+      "location": {
+        "address": {
+          "street": "Kantergasse",
+          "postal_code": "1210"
+        },
+        "coordinates": {
+          "longitude": 16.4106,
+          "latitude": 48.2779052
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58820221",
+      "station_name": "Fahrrad-Station WMS Stadlau / Mühlgrundgasse",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station WMS Stadtlau / Mühlgrundgasse"
+      },
+      "location": {
+        "address": {
+          "street": "Mühlgrundgasse",
+          "postal_code": null
+        },
+        "coordinates": {
+          "longitude": 16.4498531,
+          "latitude": 48.2204643
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-58820359",
+      "station_name": "Fahrrad-Station bei WMS Großfeldsiedlung",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station bei WMS Großfeldsiedlung/Kürschnergasse"
+      },
+      "location": {
+        "address": {
+          "street": "Kürschnergasse",
+          "postal_code": "1210"
+        },
+        "coordinates": {
+          "longitude": 16.447529,
+          "latitude": 48.2714578
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59378981",
+      "station_name": "Fahrrad-Station Base 19 / Gymnasiumstraße 85",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Base 19 / Gymnasiumstraße 85"
+      },
+      "location": {
+        "address": {
+          "street": "Gymnasiumstraße 85",
+          "postal_code": "1190"
+        },
+        "coordinates": {
+          "longitude": 16.34902,
+          "latitude": 48.23635
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59812201",
+      "station_name": "Fahrrad-Station Novaragasse, Taborstraße U2 ",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Novaragasse, Taborstraße U2 "
+      },
+      "location": {
+        "address": {
+          "street": "Novaragasse Taborstraße U2",
+          "postal_code": "1020"
+        },
+        "coordinates": {
+          "longitude": 16.38265,
+          "latitude": 48.21955
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59812463",
+      "station_name": "Fahrrad-Station Berggasse 40",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Berggasse 40"
+      },
+      "location": {
+        "address": {
+          "street": "Berggasse   40",
+          "postal_code": "1090"
+        },
+        "coordinates": {
+          "longitude": 16.36599,
+          "latitude": 48.21915
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59812765",
+      "station_name": "Fahrrad-Station Engerthstraße 57 / Maria Restituta Platz   ",
+      "operator": {
+        "company": null,
+        "branch": null
+      },
+      "location": {
+        "address": {
+          "street": "Engerthstraße    57 Maria Restituta Platz",
+          "postal_code": "1200"
+        },
+        "coordinates": {
+          "longitude": 16.38347,
+          "latitude": 48.24152
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59812939",
+      "station_name": "Fahrrad-Station Wallensteinplatz / Wallensteinstraße 34  ",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Wallensteinplatz / Wallensteinstraße 34"
+      },
+      "location": {
+        "address": {
+          "street": "Wallensteinplatz / Wallensteinstraße     34",
+          "postal_code": "1200"
+        },
+        "coordinates": {
+          "longitude": 16.37152,
+          "latitude": 48.23009
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59813480",
+      "station_name": "Fahrrad-Station bei WMS Traisengasse (Dresdnerstraße 85)",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station bei WMS Traisengasse (Dresnderstraße 85)"
+      },
+      "location": {
+        "address": {
+          "street": "Dresdnerstraße  85",
+          "postal_code": "1200"
+        },
+        "coordinates": {
+          "longitude": 16.38478,
+          "latitude": 48.23415
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59814967",
+      "station_name": "Fahrrad-Station bei WMS Kaisermühlen - Schüttauplatz",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station bei WMS Kaisermühlen - Schüttauplatz"
+      },
+      "location": {
+        "address": {
+          "street": "bei WMS Kaisermühlen - Schüttauplatz",
+          "postal_code": "1220"
+        },
+        "coordinates": {
+          "longitude": 16.4236375,
+          "latitude": 48.2260774
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59815256",
+      "station_name": "Fahrrad-Station Schleife Rodaun",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Schleife Rodaun "
+      },
+      "location": {
+        "address": {
+          "street": "Ketzergasse  435",
+          "postal_code": "1230"
+        },
+        "coordinates": {
+          "longitude": 16.2628012,
+          "latitude": 48.1336207
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59815459",
+      "station_name": "Fahrrad-Station Vivenotgasse 65-67",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Vivenotgasse 65-67"
+      },
+      "location": {
+        "address": {
+          "street": "Vivenotgasse  65-67",
+          "postal_code": "1120"
+        },
+        "coordinates": {
+          "longitude": 16.33167,
+          "latitude": 48.17529
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59815729",
+      "station_name": "Fahrrad-Station Hermann-Broch-Gasse 6",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Hermann-Broch-Gasse 6"
+      },
+      "location": {
+        "address": {
+          "street": "Hermann-Broch-Gasse  6",
+          "postal_code": "1120"
+        },
+        "coordinates": {
+          "longitude": 16.30342,
+          "latitude": 48.16552
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59815952",
+      "station_name": "Fahrrad-Station Hietzinger Kai ggü. 169 (Ausgang U4 Ober St. Veit)",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Hietzinger Kai"
+      },
+      "location": {
+        "address": {
+          "street": "Hietzinger Kai  ggü. 169",
+          "postal_code": "1130"
+        },
+        "coordinates": {
+          "longitude": 16.27483,
+          "latitude": 48.19222
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59816125",
+      "station_name": "Fahrrad-Station Hermesstraße ggü. 1B",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Hermesstraße ggü. 1B"
+      },
+      "location": {
+        "address": {
+          "street": "Hermesstraße  ggü. 1B",
+          "postal_code": "1130"
+        },
+        "coordinates": {
+          "longitude": 16.2824,
+          "latitude": 48.168
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-59816586",
+      "station_name": "Fahrrad-Station Geiselbergstraße / Bahnhofvorplatz",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Geiselbergstraße / Bahnhofvorplatz"
+      },
+      "location": {
+        "address": {
+          "street": "Geiselbergstraße / Bahnhofvorplatz",
+          "postal_code": "1110"
+        },
+        "coordinates": {
+          "longitude": 16.40732,
+          "latitude": 48.17506
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-60011226",
+      "station_name": "Fahrrad-Station Erdberg U3",
+      "operator": {
+        "company": null,
+        "branch": null
+      },
+      "location": {
+        "address": {
+          "street": "Erdbergstraße",
+          "postal_code": "1030"
+        },
+        "coordinates": {
+          "longitude": 16.41504,
+          "latitude": 48.19054
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-62089299",
+      "station_name": "Fahrrad-Station Lassallestraße 9 ",
+      "operator": {
+        "company": "ÖAMTC ",
+        "branch": "Fahrrad-Station Lassallestraße 9 "
+      },
+      "location": {
+        "address": {
+          "street": "Lassallestraße  9",
+          "postal_code": "1020"
+        },
+        "coordinates": {
+          "longitude": 16.3997735,
+          "latitude": 48.2232899
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-62938481",
+      "station_name": "Fahrrad-Station Meiereistraße / Vorgartenstraße ",
+      "operator": {
+        "company": "ÖAMTC ",
+        "branch": "Fahrrad-Station Meiereistraße/ Vorgartenstraße"
+      },
+      "location": {
+        "address": {
+          "street": "Meiereistraße/ Vorgartenstraße ggü.Olympiaplatz 2",
+          "postal_code": "1020"
+        },
+        "coordinates": {
+          "longitude": 16.4220331,
+          "latitude": 48.2099568
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-62938672",
+      "station_name": "Fahrrad-Station Neubaugürtel  ggü54 / Burggasse U6 ",
+      "operator": {
+        "company": "ÖAMTC ",
+        "branch": "Fahrrad-Station Neubaugürtel  ggü54 / Burggasse U6 "
+      },
+      "location": {
+        "address": {
+          "street": "Neubaugürtel  ggü54/ Burggasse U6",
+          "postal_code": "1070"
+        },
+        "coordinates": {
+          "longitude": 16.3373432,
+          "latitude": 48.2037719
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-62938916",
+      "station_name": "Fahrrad-Station Kundratstraße",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Kundratstraße"
+      },
+      "location": {
+        "address": {
+          "street": "Kundratstraße 4",
+          "postal_code": "1100"
+        },
+        "coordinates": {
+          "longitude": 16.355099,
+          "latitude": 48.1761892
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-62939128",
+      "station_name": "Fahrrad-Station Herzgasse / Landgutgasse / Waldmüllerpark 1",
+      "operator": {
+        "company": "ÖAMTC ",
+        "branch": "Fahrrad-Station Herzgasse/ Landgutgasse /Waldmüllerpark  "
+      },
+      "location": {
+        "address": {
+          "street": "Herzgasse / Landgutgasse / Waldmüllerpark 1",
+          "postal_code": "1100"
+        },
+        "coordinates": {
+          "longitude": 16.3675478,
+          "latitude": 48.1812194
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-62939319",
+      "station_name": "Fahrrad-Station Absberggasse ggü. 53 / Ecke Laaer-Berg-Straße",
+      "operator": {
+        "company": "ÖAMTC ",
+        "branch": "Fahrrad-Station Absberggasse ggü. 53 / Ecke Laaer-Berg-Straße"
+      },
+      "location": {
+        "address": {
+          "street": "Absberggasse ggü. 53 / Ecke Laaer-Berg-Straße",
+          "postal_code": "1100"
+        },
+        "coordinates": {
+          "longitude": 16.3863659,
+          "latitude": 48.16711712
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-63091331",
+      "station_name": "Fahrrad-Station Ausgang S+U Hausfeldstraße",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Ausgang S+U Hausfeldstraße"
+      },
+      "location": {
+        "address": {
+          "street": "Ausgang S+U Hausfeldstraße",
+          "postal_code": "1220"
+        },
+        "coordinates": {
+          "longitude": 16.48678,
+          "latitude": 48.23348
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-63091527",
+      "station_name": "Fahrrad-Station Erzherzog-Karl-Straße 127/ Ecke Vernholzgasse",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Erzherzog-Karl-Straße 127/ Ecke Vernholzgasse "
+      },
+      "location": {
+        "address": {
+          "street": "Erzherzog-Karl-Straße 127/ Ecke Vernholzgasse (beim Vorplatz S-Bahn)",
+          "postal_code": "1220"
+        },
+        "coordinates": {
+          "longitude": 16.45334,
+          "latitude": 48.22907
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-63091812",
+      "station_name": "Fahrrad-Station Wulzendorfstraße",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Wulzendorfstraße"
+      },
+      "location": {
+        "address": {
+          "street": "Wulzendorfstraße 89",
+          "postal_code": "1220"
+        },
+        "coordinates": {
+          "longitude": 16.47503,
+          "latitude": 48.21333
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-63091989",
+      "station_name": "Fahrrad-Station Pirquetgasse 10 / Ecke Zanggasse",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrradstation Pirquetgasse 10 / Ecke Zanggasse"
+      },
+      "location": {
+        "address": {
+          "street": "Pirquetgasse 10",
+          "postal_code": "1220"
+        },
+        "coordinates": {
+          "longitude": 16.48408,
+          "latitude": 48.2406
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70003157",
+      "station_name": "Fahrrad-Station Hietzing (Eduard-Klein-Gasse 1)",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Hietzing"
+      },
+      "location": {
+        "address": {
+          "street": "Eduard-Klein-Gasse  1",
+          "postal_code": "1130"
+        },
+        "coordinates": {
+          "longitude": 16.302419,
+          "latitude": 48.187814
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70003855",
+      "station_name": "Fahrrad-Station Mittersteig  ggü. 23",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Mittersteig"
+      },
+      "location": {
+        "address": {
+          "street": "Mittersteig  ggü. 23",
+          "postal_code": "1050"
+        },
+        "coordinates": {
+          "longitude": 16.36158,
+          "latitude": 48.189777
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70004081",
+      "station_name": "Fahrrad-Station Keißlergasse ggü. 18 (Hütteldorf S U)",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Keißlergasse"
+      },
+      "location": {
+        "address": {
+          "street": "Keißlergasse  ggü. 18 (Hütteldorf S U)",
+          "postal_code": "1140"
+        },
+        "coordinates": {
+          "longitude": 16.2617682,
+          "latitude": 48.1981095
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70007035",
+      "station_name": "Fahrrad-Station Märzstraße / Selzergasse",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Märzstraße / Selzergasse"
+      },
+      "location": {
+        "address": {
+          "street": "Märzstraße / Selzergasse",
+          "postal_code": "1150"
+        },
+        "coordinates": {
+          "longitude": 16.3231781,
+          "latitude": 48.1967871
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70007166",
+      "station_name": "Fahrrad-Station Paltaufgasse 12-14 (Ottakring S U)",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Paltaufgasse 12-14 (Ottakring S U)"
+      },
+      "location": {
+        "address": {
+          "street": "Paltaufgasse 12-14 (Ottakring S U)",
+          "postal_code": "1160"
+        },
+        "coordinates": {
+          "longitude": 16.3118102,
+          "latitude": 48.2118937
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70007317",
+      "station_name": "Fahrrad-Station Hernalser Gürtel ggü. 47, U6 Alser Straße",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Hernalser Gürtel ggü. 47, U6 Alser Straße"
+      },
+      "location": {
+        "address": {
+          "street": "Hernalser Gürtel ggü. 47, U6 Alser Straße",
+          "postal_code": "1170"
+        },
+        "coordinates": {
+          "longitude": 16.3416776,
+          "latitude": 48.2170531
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70007546",
+      "station_name": "Fahrrad-Station Dornerplatz 10",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Dornerplatz 10"
+      },
+      "location": {
+        "address": {
+          "street": "Dornerplatz 10",
+          "postal_code": "1170"
+        },
+        "coordinates": {
+          "longitude": 16.3346003,
+          "latitude": 48.2214099
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70008281",
+      "station_name": "Fahrrad-Station Billrothstraße 75A",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Billrothstraße 75A"
+      },
+      "location": {
+        "address": {
+          "street": "Billrothstraße  75A",
+          "postal_code": "1190"
+        },
+        "coordinates": {
+          "longitude": 16.3445834,
+          "latitude": 48.2445023
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70008569",
+      "station_name": "Fahrrad-Station Donaufelder Straße / Ecke Fultonstraße ggü 31",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Donaufelder Straße / Ecke Fultonstraße ggü 31"
+      },
+      "location": {
+        "address": {
+          "street": "Donaufelder Straße  Ecke Fultonstraße ggü 31",
+          "postal_code": "1210"
+        },
+        "coordinates": {
+          "longitude": 16.41413,
+          "latitude": 48.25304
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70308285",
+      "station_name": "Fahrrad-Station Markgraf-Rüdiger-Straße 17 / Ecke Kriemhildplatz",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Markgraf-Rüdiger-Straße "
+      },
+      "location": {
+        "address": {
+          "street": "Markgraf-Rüdiger-Straße  17",
+          "postal_code": "1150"
+        },
+        "coordinates": {
+          "longitude": 16.3297351,
+          "latitude": 48.2026786
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-70308424",
+      "station_name": "Fahrrad-Station Svetelskystraße (Etrichstraße/Ecke Sängergasse)",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Svetelskystraße (Etrichstraße/Ecke Sängergasse)"
+      },
+      "location": {
+        "address": {
+          "street": "Svetelskystraße",
+          "postal_code": "1110"
+        },
+        "coordinates": {
+          "longitude": 16.46741,
+          "latitude": 48.15416
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-72232859",
+      "station_name": "Fahrrad-Station Lange Gasse 66 / Schönbornpark",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Lange Gasse 66 / Schönbornpark"
+      },
+      "location": {
+        "address": {
+          "street": "Lange Gasse 66",
+          "postal_code": "1080"
+        },
+        "coordinates": {
+          "longitude": 16.351634,
+          "latitude": 48.213086
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-75714537",
+      "station_name": "Fahrrad-Station Fasanplatz",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Fasanplatz"
+      },
+      "location": {
+        "address": {
+          "street": "Obere Bahngasse (Rennweg S) 2",
+          "postal_code": "1030"
+        },
+        "coordinates": {
+          "longitude": 16.3867038,
+          "latitude": 48.1940469
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-75715565",
+      "station_name": "Fahrrad-Station Gußhausstraße",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Gußhausstraße"
+      },
+      "location": {
+        "address": {
+          "street": "Gußhausstraße 14",
+          "postal_code": "1040"
+        },
+        "coordinates": {
+          "longitude": 16.371744,
+          "latitude": 48.197291
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-77771289",
+      "station_name": "Fahrrad-Station Franz-Josefs-Bhf.",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Franz-Josefs-Bhf."
+      },
+      "location": {
+        "address": {
+          "street": "Althanstraße 1-3",
+          "postal_code": "1090"
+        },
+        "coordinates": {
+          "longitude": 16.360301,
+          "latitude": 48.226041
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-81094928",
+      "station_name": "Fahrrad-Station Alserstraße",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Alserstr."
+      },
+      "location": {
+        "address": {
+          "street": "Alserstr. 28",
+          "postal_code": "1090"
+        },
+        "coordinates": {
+          "longitude": 16.347025,
+          "latitude": 48.215499
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    },
+    {
+      "station_id": "st-82634430",
+      "station_name": "Fahrrad-Station Nationalbibiliothek",
+      "operator": {
+        "company": "ÖAMTC",
+        "branch": "Fahrrad-Station Nationalbibiliothek"
+      },
+      "location": {
+        "address": {
+          "street": "Josefsplatz  4",
+          "postal_code": "1010"
+        },
+        "coordinates": {
+          "longitude": 16.367163,
+          "latitude": 48.206012
+        }
+      },
+      "availability": {
+        "open_all_day": true
+      }
+    }
+  ]
+}

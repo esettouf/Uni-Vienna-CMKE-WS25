@@ -1,0 +1,889 @@
+{
+  "metadata": {
+    "dataset": "Vienna Neighborhood Cargo Bikes (Grätzlräder)",
+    "description": "# Vienna Neighborhood Cargo Bikes (Grätzlräder). This dataset contains locations of shared cargo bikes in Vienna neighborhoods. These are heavy-duty bicycles available for borrowing by residents. status: Aktiv = Active.",
+    "total_locations": 50,
+    "active_locations": 50,
+    "postal_codes_covered": [
+      1010,
+      1020,
+      1030,
+      1040,
+      1050,
+      1060,
+      1070,
+      1080,
+      1090,
+      1100,
+      1120,
+      1140,
+      1150,
+      1160,
+      1180,
+      1190,
+      1210,
+      1220,
+      1230
+    ],
+    "service_type": "community cargo bike sharing for borrowing by residents",
+    "search_keyword": [
+      "cargo bike vienna",
+      "Grätzlrad",
+      "shared cargo bicycle",
+      "heavy duty bicycle",
+      "neighborhood bike sharing"
+    ]
+  },
+  "cargo_bikes": [
+    {
+      "postal_code": 1180,
+      "location_name": "Gersthof",
+      "address": "Gentzgasse 160",
+      "website": "https://www.graetzlrad.wien/bicycle/gersthof/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets Classic Long",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.32949237,
+          "latitude": 48.23147405
+        },
+        "point_geometry_wkt": "POINT (16.32949237901341 48.23147411689627)"
+      }
+    },
+    {
+      "postal_code": 1090,
+      "location_name": "WUK",
+      "address": "Währinger Straße 59",
+      "website": "https://www.graetzlrad.wien/bicycle/wuk/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets Classic Long",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35125961,
+          "latitude": 48.2230104
+        },
+        "point_geometry_wkt": "POINT (16.351259611846718 48.22301046951671)"
+      }
+    },
+    {
+      "postal_code": 1020,
+      "location_name": "Mobilitaetsagentur ",
+      "address": "Große Sperlgasse 4",
+      "website": "https://www.graetzlrad.wien/bicycle/mobilitaetsagentur/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Urban Arrow Family",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.37836371,
+          "latitude": 48.2164559
+        },
+        "point_geometry_wkt": "POINT (16.378363712638297 48.2164559693564)"
+      }
+    },
+    {
+      "postal_code": 1070,
+      "location_name": "Reanimated Bikes ",
+      "address": "Westbahnstraße 35",
+      "website": "https://www.graetzlrad.wien/bicycle/reanimated-bikes/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets Classic Long",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.34110751,
+          "latitude": 48.2017202
+        },
+        "point_geometry_wkt": "POINT (16.341107512883017 48.201720269691364)"
+      }
+    },
+    {
+      "postal_code": 1020,
+      "location_name": "Stuwer",
+      "address": "Stuwerstraße 47",
+      "website": "https://www.graetzlrad.wien/bicycle/stuwer/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Christiania Light",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.40686471,
+          "latitude": 48.2189604
+        },
+        "point_geometry_wkt": "POINT (16.4068647124194 48.21896046982823)"
+      }
+    },
+    {
+      "postal_code": 1030,
+      "location_name": "Huberista",
+      "address": "Erdbergstraße 22",
+      "website": "https://www.graetzlrad.wien/bicycle/huberista/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Butchers and bicycles MK1 Vario",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.39429957,
+          "latitude": 48.20199898
+        },
+        "point_geometry_wkt": "POINT (16.39429957069246 48.20199904746921)"
+      }
+    },
+    {
+      "postal_code": 1070,
+      "location_name": "Karja",
+      "address": "Urban-LoritzPlatz 8",
+      "website": "https://www.graetzlrad.wien/bicycle/karja/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets Classic Long",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.33903983,
+          "latitude": 48.20133552
+        },
+        "point_geometry_wkt": "POINT (16.339039833515578 48.20133558950129)"
+      }
+    },
+    {
+      "postal_code": 1150,
+      "location_name": "Primetours",
+      "address": "Reindorfgasse 25",
+      "website": "https://www.graetzlrad.wien/bicycle/primetours/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets Classic Long",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.33016927,
+          "latitude": 48.18996652
+        },
+        "point_geometry_wkt": "POINT (16.330169274362046 48.18996658131973)"
+      }
+    },
+    {
+      "postal_code": 1100,
+      "location_name": "velo.wien",
+      "address": "Troststrasse 114",
+      "website": "https://www.graetzlrad.wien/bicycle/velo/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Hagen Flagship",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35372936,
+          "latitude": 48.17288047
+        },
+        "point_geometry_wkt": "POINT (16.353729363223295 48.17288054039154)"
+      }
+    },
+    {
+      "postal_code": 1120,
+      "location_name": "Fahrradwerkstatt Flickschuh",
+      "address": "Hetzendorfer Straße 81",
+      "website": "https://www.graetzlrad.wien/bicycle/flickschuh/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Radkutsche Rapid",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.30823081,
+          "latitude": 48.1672455
+        },
+        "point_geometry_wkt": "POINT (16.308230812803927 48.16724556964798)"
+      }
+    },
+    {
+      "postal_code": 1140,
+      "location_name": "Velobis",
+      "address": "Johnstraße 1-3",
+      "website": "https://www.graetzlrad.wien/bicycle/velobis/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Dolly Max Drive",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.31632161,
+          "latitude": 48.1928003
+        },
+        "point_geometry_wkt": "POINT (16.316321612868638 48.192800369407436)"
+      }
+    },
+    {
+      "postal_code": 1150,
+      "location_name": "Popsykkel",
+      "address": "Reindorfgasse 9",
+      "website": "https://www.graetzlrad.wien/bicycle/popsykkel/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Larry vs Harry Bullitt",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.33048931,
+          "latitude": 48.1883833
+        },
+        "point_geometry_wkt": "POINT (16.33048931206871 48.18838337000549)"
+      }
+    },
+    {
+      "postal_code": 1230,
+      "location_name": "WSEB",
+      "address": "Lemböckgasse 53-55",
+      "website": "https://www.graetzlrad.wien/bicycle/wseb/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Urban Arrow Family",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.30999606,
+          "latitude": 48.13364087
+        },
+        "point_geometry_wkt": "POINT (16.309996061949665 48.13364093960749)"
+      }
+    },
+    {
+      "postal_code": 1100,
+      "location_name": "Mio Transporter ",
+      "address": "Bloch-Bauer-Promenade 20",
+      "website": "https://www.graetzlrad.wien/bicycle/mio-transporter",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bullitt mit Carla Cargo Anhänger",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.38586803,
+          "latitude": 48.17944074
+        },
+        "point_geometry_wkt": "POINT (16.38586803508998 48.179440804871405)"
+      }
+    },
+    {
+      "postal_code": 1080,
+      "location_name": "Le Bon Mot",
+      "address": "Florianigasse 10/3/2",
+      "website": "https://www.graetzlrad.wien/bicycle/le-bon-mot/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Cube Cargo",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35332815,
+          "latitude": 48.21216752
+        },
+        "point_geometry_wkt": "POINT (16.353328154380694 48.212167582006145)"
+      }
+    },
+    {
+      "postal_code": 1220,
+      "location_name": "Trude",
+      "address": "Hannah-Arendt-Platz 1",
+      "website": "https://www.graetzlrad.wien/bicycle/aspern-seestadt-e-trike/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets CargoTrike Classic",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.50125873,
+          "latitude": 48.22412414
+        },
+        "point_geometry_wkt": "POINT (16.501258739842662 48.22412420760352)"
+      }
+    },
+    {
+      "postal_code": 1010,
+      "location_name": "Wiener Börse",
+      "address": "Wallnerstraße 8",
+      "website": "https://www.graetzlrad.wien/bicycle/boerse/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "CaGo FS200",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.36612728,
+          "latitude": 48.21024505
+        },
+        "point_geometry_wkt": "POINT (16.366127280911794 48.21024511592035)"
+      }
+    },
+    {
+      "postal_code": 1100,
+      "location_name": "Lastenexpress",
+      "address": "Maria-Lassnig-Straße 34",
+      "website": "https://www.graetzlrad.wien/bicycle/lastenexpress/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Larry vs Harry Bullitt",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.38777296,
+          "latitude": 48.17846802
+        },
+        "point_geometry_wkt": "POINT (16.387772962474592 48.178468089636674)"
+      }
+    },
+    {
+      "postal_code": 1100,
+      "location_name": "Schwerlastanhänger im Sonnwendviertel",
+      "address": "Maria-Lassnig-Straße 36",
+      "website": "https://www.graetzlrad.wien/bicycle/schwerlastanhaenger-im-sonnwendviertel/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Carla Cargo",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.38816625,
+          "latitude": 48.17794106
+        },
+        "point_geometry_wkt": "POINT (16.38816625214545 48.17794112626171)"
+      }
+    },
+    {
+      "postal_code": 1020,
+      "location_name": "Starbike",
+      "address": "Bruno-Marek-Alle 11",
+      "website": "https://www.graetzlrad.wien/bicycle/starbike/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Cannondale Wonderwagen",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.39266785,
+          "latitude": 48.22695461
+        },
+        "point_geometry_wkt": "POINT (16.3926678552014 48.226954675852156)"
+      }
+    },
+    {
+      "postal_code": 1180,
+      "location_name": "Währing",
+      "address": "Währinger Straße 122",
+      "website": "https://www.graetzlrad.wien/bicycle/waehring/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets CargoTrike Cruiser",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.34305494,
+          "latitude": 48.22665514
+        },
+        "point_geometry_wkt": "POINT (16.343054949082767 48.226655204973255)"
+      }
+    },
+    {
+      "postal_code": 1040,
+      "location_name": "Teenietreff FUX4",
+      "address": "Favoritenstrasse 38",
+      "website": "https://www.graetzlrad.wien/bicycle/teenietreff-fux4/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Vogue Troy",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.37107001,
+          "latitude": 48.19121426
+        },
+        "point_geometry_wkt": "POINT (16.37107001873796 48.191214329448236)"
+      }
+    },
+    {
+      "postal_code": 1120,
+      "location_name": "Kostnix-Laden",
+      "address": "Erlgasse 27",
+      "website": "https://www.graetzlrad.wien/bicycle/kostnix-laden/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Cangoo Easy",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.32796977,
+          "latitude": 48.17737122
+        },
+        "point_geometry_wkt": "POINT (16.327969778723027 48.17737128595219)"
+      }
+    },
+    {
+      "postal_code": 1160,
+      "location_name": "Elfi",
+      "address": "Haberlgasse 76",
+      "website": "https://www.graetzlrad.wien/bicycle/elfi",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Riese und Müller Transporter 65 vario",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.3315074,
+          "latitude": 48.21300944
+        },
+        "point_geometry_wkt": "POINT (16.33150740439704 48.213009505647136)"
+      }
+    },
+    {
+      "postal_code": 1060,
+      "location_name": "Rooming Inn",
+      "address": "Gumpendorferstraße 17",
+      "website": "https://www.graetzlrad.wien/bicycle/rooming-inn",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Babboe Curve",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.36035794,
+          "latitude": 48.19953855
+        },
+        "point_geometry_wkt": "POINT (16.360357942991975 48.19953862088423)"
+      }
+    },
+    {
+      "postal_code": 1030,
+      "location_name": "Effenberg",
+      "address": "Baumgasse 79",
+      "website": "https://www.graetzlrad.wien/bicycle/effenberg/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Babboe Flow",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.40558316,
+          "latitude": 48.19295897
+        },
+        "point_geometry_wkt": "POINT (16.40558316223265 48.19295903560386)"
+      }
+    },
+    {
+      "postal_code": 1220,
+      "location_name": "Ursi",
+      "address": "Hannah-Arendt-Platz 1",
+      "website": "https://www.graetzlrad.wien/bicycle/seestadt-aspern-e-bike/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Urban Arrow Family",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.50174845,
+          "latitude": 48.22403456
+        },
+        "point_geometry_wkt": "POINT (16.501748458756083 48.224034622547556)"
+      }
+    },
+    {
+      "postal_code": 1220,
+      "location_name": "Ferdi",
+      "address": "Hannah-Arendt-Platz 1",
+      "website": "https://www.graetzlrad.wien/bicycle/seestadt-aspern-trike/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Fietsfabriek Bakfiets Classic",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.50161117,
+          "latitude": 48.22433499
+        },
+        "point_geometry_wkt": "POINT (16.501611179173587 48.22433505184522)"
+      }
+    },
+    {
+      "postal_code": 1100,
+      "location_name": "Smarter Together",
+      "address": "Quellenstraße 149",
+      "website": "https://www.graetzlrad.wien/bicycle/smarter-together/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets Classic Short",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.37031241,
+          "latitude": 48.1757001
+        },
+        "point_geometry_wkt": "POINT (16.370312412179928 48.175700169351586)"
+      }
+    },
+    {
+      "postal_code": 1030,
+      "location_name": "3Rad",
+      "address": "Erdbergstraße 22",
+      "website": "https://www.graetzlrad.wien/bicycle/3rad/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Nihola Family",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.39457757,
+          "latitude": 48.20229213
+        },
+        "point_geometry_wkt": "POINT (16.394577578271832 48.20229219548234)"
+      }
+    },
+    {
+      "postal_code": 1190,
+      "location_name": "Nachbarschaft",
+      "address": "Wenckebachgasse 49",
+      "website": "https://www.graetzlrad.wien/bicycle/nachbarschaft/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Urban Arrow Family",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.33742871,
+          "latitude": 48.2534769
+        },
+        "point_geometry_wkt": "POINT (16.33742871281601 48.253476969794725)"
+      }
+    },
+    {
+      "postal_code": 1100,
+      "location_name": "Familienrad",
+      "address": "Maria-Lassnig-Straße 32",
+      "website": "https://www.graetzlrad.wien/bicycle/familienrad/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets Classic Long",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.38759214,
+          "latitude": 48.17900525
+        },
+        "point_geometry_wkt": "POINT (16.387592150467107 48.17900531784068)"
+      }
+    },
+    {
+      "postal_code": 1210,
+      "location_name": "Nordsternmobil",
+      "address": "Brünner Straße 27",
+      "website": "https://www.graetzlrad.wien/bicycle/nordsternmobil/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Christiania Event",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.39973421,
+          "latitude": 48.2615142
+        },
+        "point_geometry_wkt": "POINT (16.399734212251754 48.26151427008021)"
+      }
+    },
+    {
+      "postal_code": 1050,
+      "location_name": "zinc und Caffe vom See",
+      "address": "Kettenbrückengasse 17",
+      "website": "https://www.graetzlrad.wien/bicycle/zinc/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Larry vs Harry Bullit",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35994133,
+          "latitude": 48.19580532
+        },
+        "point_geometry_wkt": "POINT (16.3599413362177 48.195805384312806)"
+      }
+    },
+    {
+      "postal_code": 1160,
+      "location_name": "Klub Ensemble",
+      "address": "Paletzgasse 22-24",
+      "website": "https://www.graetzlrad.wien/bicycle/klub-ensemble/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Larry vs Harry Bullitt",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.31789242,
+          "latitude": 48.22083911
+        },
+        "point_geometry_wkt": "POINT (16.317892422707047 48.22083917255466)"
+      }
+    },
+    {
+      "postal_code": 1160,
+      "location_name": "Die Schöne Pfuscherei",
+      "address": "Kuffnergasse 7",
+      "website": "https://www.graetzlrad.wien/bicycle/schoene-pfuscherei/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Bakfiets CargoTrike",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.32274679,
+          "latitude": 48.21179882
+        },
+        "point_geometry_wkt": "POINT (16.322746794897885 48.21179888968393)"
+      }
+    },
+    {
+      "postal_code": 1090,
+      "location_name": "4lthangrund",
+      "address": "Augasse 2-6",
+      "website": "https://www.graetzlrad.wien/bicycle/4lthangrund/",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Olynko JSM1",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35718955,
+          "latitude": 48.23199477
+        },
+        "point_geometry_wkt": "POINT (16.35718955239011 48.23199483176288)"
+      }
+    },
+    {
+      "postal_code": 1010,
+      "location_name": "Hochschüler_innenschaft der Akademie der bildenden",
+      "address": "Schillerplatz 3",
+      "website": "https://www.graetzlrad.wien/bicycle/hochschueler_innenschaft-der-akademie-der-bildenden-kuenste",
+      "cargo_bike_type": {
+        "cargo_bike_type": "eBullitt",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.36524776,
+          "latitude": 48.20170438
+        },
+        "point_geometry_wkt": "POINT (16.365247761731663 48.20170444618739)"
+      }
+    },
+    {
+      "postal_code": 1140,
+      "location_name": "Tante Käthes Grätzlrad",
+      "address": "Käthe-Dorsch-Gasse 17/Stg.4/Top1",
+      "website": "https://www.graetzlrad.wien/bicycle/tante-kaethes-graetzlrad",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Winora F.U.B. 3W",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.26992368,
+          "latitude": 48.19429326
+        },
+        "point_geometry_wkt": "POINT (16.269923687738956 48.194293323724345)"
+      }
+    },
+    {
+      "postal_code": 1070,
+      "location_name": "Radplatz",
+      "address": "Kaiserstraße 106",
+      "website": "https://www.graetzlrad.wien/bicycle/radplatz",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Velo de Ville ",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.33944515,
+          "latitude": 48.20826476
+        },
+        "point_geometry_wkt": "POINT (16.339445153665864 48.20826482806315)"
+      }
+    },
+    {
+      "postal_code": 1220,
+      "location_name": "Grätzlrad Kagran",
+      "address": "Georg-Bilgeri-Straße 44",
+      "website": "https://www.graetzlrad.wien/bicycle/graetzlrad-kagran",
+      "cargo_bike_type": {
+        "cargo_bike_type": "E-Bullit",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.44544779,
+          "latitude": 48.2378138
+        },
+        "point_geometry_wkt": "POINT (16.445447792712557 48.23781386474309)"
+      }
+    },
+    {
+      "postal_code": 1210,
+      "location_name": "Repa-Rad-Tur",
+      "address": "Bessemerstraße 38",
+      "website": "https://www.graetzlrad.wien/bicycle/repa-rad-tur",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Urban Arrow ",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.41377696,
+          "latitude": 48.25721977
+        },
+        "point_geometry_wkt": "POINT (16.413776961826663 48.25721983395432)"
+      }
+    },
+    {
+      "postal_code": 1020,
+      "location_name": "Goldener Papagei",
+      "address": "Praterstraße 17 ",
+      "website": "https://www.graetzlrad.wien/bicycle/goldener-papagei",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Kettler Cargoline HT 600",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.38205934,
+          "latitude": 48.213779
+        },
+        "point_geometry_wkt": "POINT (16.382059346453815 48.21377907000035)"
+      }
+    },
+    {
+      "postal_code": 1220,
+      "location_name": "Donaumuli",
+      "address": "Bernoullistraße 1 Ecke Curiegasse",
+      "website": "https://www.graetzlrad.wien/bicycle/donaumuli",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Muli Motor EU",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.43864324,
+          "latitude": 48.24109209
+        },
+        "point_geometry_wkt": "POINT (16.43864324175934 48.241092158987236)"
+      }
+    },
+    {
+      "postal_code": 1020,
+      "location_name": "Maxi-Rad",
+      "address": "Max-Winter-Platz 23",
+      "website": "https://www.graetzlrad.wien/bicycle/maxi-rad",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Riese&Müller Carrie Vario",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.40027332,
+          "latitude": 48.22084961
+        },
+        "point_geometry_wkt": "POINT (16.400273322939928 48.220849671773514)"
+      }
+    },
+    {
+      "postal_code": 1020,
+      "location_name": "Rollstuhl-Grätzlrad",
+      "address": "\r\nIlgplatz 2",
+      "website": "https://www.graetzlrad.wien/bicycle/rollstuhl-graetzlrad",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Nihola Flex 2.0",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.4046077,
+          "latitude": 48.21937543
+        },
+        "point_geometry_wkt": "POINT (16.404607707745573 48.219375501083285)"
+      }
+    },
+    {
+      "postal_code": 1080,
+      "location_name": "Grätzllabor Josefstadt",
+      "address": "Lederergasse 23/8/EG",
+      "website": "https://www.graetzlrad.wien/bicycle/graetzllabor-josefstadt",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Christiania Bike ",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.34844133,
+          "latitude": 48.21258438
+        },
+        "point_geometry_wkt": "POINT (16.348441340378177 48.2125844500842)"
+      }
+    },
+    {
+      "postal_code": 1090,
+      "location_name": "Magika",
+      "address": "Porzellangasse 49 /2/1",
+      "website": "https://www.graetzlrad.wien/bicycle/magika",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Douze",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.36139757,
+          "latitude": 48.22380722
+        },
+        "point_geometry_wkt": "POINT (16.36139758006038 48.2238072844034)"
+      }
+    },
+    {
+      "postal_code": 1080,
+      "location_name": "Die Schenke",
+      "address": "\r\nPiaristengasse 33",
+      "website": "https://www.graetzlrad.wien/bicycle/die-schenke",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Babboe Curve-E",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.35056973,
+          "latitude": 48.20899401
+        },
+        "point_geometry_wkt": "POINT (16.35056973501975 48.20899408103199)"
+      }
+    },
+    {
+      "postal_code": 1180,
+      "location_name": "Akoko",
+      "address": "Währinger Straße 131",
+      "website": "https://www.graetzlrad.wien/bicycle/akoko",
+      "cargo_bike_type": {
+        "cargo_bike_type": "Johansson Fiete",
+        "status": "Aktiv"
+      },
+      "location": {
+        "coordinates": {
+          "longitude": 16.33754997,
+          "latitude": 48.22766876
+        },
+        "point_geometry_wkt": "POINT (16.337549977608024 48.2276688230315)"
+      }
+    }
+  ]
+}

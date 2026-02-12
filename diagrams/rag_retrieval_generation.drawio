@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 OPR/124.0.0.0" version="29.2.7">
+  <diagram name="Page-1" id="ZMP__QjJ-gbGcOY-NgVI">
+    <mxGraphModel dx="1160" dy="839" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="374.88" y="239.51999999999998" as="sourcePoint" />
+            <mxPoint x="460" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-2" edge="1" parent="1" source="MPtap7yKpMhz3_7cUk8D-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="MPtap7yKpMhz3_7cUk8D-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Query&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;&quot;Where in the 9. district do I find public bicycles?&quot;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="LangChain retriever method finds relevant Documents" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="373.88" y="230" as="sourcePoint" />
+            <mxPoint x="373.88" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="373.88" y="230" as="sourcePoint" />
+            <mxPoint x="313.88" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;labelPosition=right;verticalLabelPosition=top;align=left;verticalAlign=bottom;" value="&lt;span style=&quot;color: rgb(189, 199, 212); font-size: 7px; text-wrap-mode: nowrap;&quot;&gt;Letter of Mayor of Vienna on Bicycle Infrastructure&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="333.88" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=none;strokeColor=#2D7600;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;labelBackgroundColor=none;noLabel=1;" value="&lt;span style=&quot;font-family: Helvetica; font-size: 7px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Tool Stations&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="333.88" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="&lt;span style=&quot;color: rgb(189, 199, 212); font-family: Helvetica; font-size: 7px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Map of Vienna&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="403.88" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="&lt;span style=&quot;color: rgb(189, 199, 212); font-size: 7px; text-wrap-mode: nowrap;&quot;&gt;Bicycle Stations&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="393.88" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="333.88" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="&lt;span style=&quot;color: rgb(189, 199, 212); font-size: 7px; text-wrap-mode: nowrap;&quot;&gt;Bicycle Station in 9. district&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="20" x="363.88" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-13" edge="1" parent="1" source="MPtap7yKpMhz3_7cUk8D-4" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="233.88" y="240" as="sourcePoint" />
+            <mxPoint x="300" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-20" edge="1" parent="1" source="MPtap7yKpMhz3_7cUk8D-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="MPtap7yKpMhz3_7cUk8D-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="Ollama integrated into LangChain" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Response" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Query&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;&quot;Where in the 9. district do I find public bicycles?&quot;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="353.88" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="MPtap7yKpMhz3_7cUk8D-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="240" as="sourcePoint" />
+            <mxPoint x="619.8800000000001" y="239.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-19" edge="1" parent="1" source="MPtap7yKpMhz3_7cUk8D-17" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="MPtap7yKpMhz3_7cUk8D-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="320" as="sourcePoint" />
+            <mxPoint x="836.1199999999999" y="400.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MPtap7yKpMhz3_7cUk8D-21" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="ChromaDB Vector Storage" vertex="1">
+          <mxGeometry height="302" width="170" x="300" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

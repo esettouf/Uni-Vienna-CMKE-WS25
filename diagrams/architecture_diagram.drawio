@@ -1,0 +1,198 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 OPR/125.0.0.0" version="29.3.2">
+  <diagram name="Page-1" id="tkIKjXdPCi2_X8bTKodM">
+    <mxGraphModel dx="166" dy="1683" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-51" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="360" width="200" x="2390" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-44" parent="zdidwKG5aRIk5w6GMzkh-51" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Docker.svg;" value="" vertex="1">
+          <mxGeometry height="160" width="195.12" x="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-45" parent="zdidwKG5aRIk5w6GMzkh-51" style="swimlane;whiteSpace=wrap;html=1;" value="chroma" vertex="1">
+          <mxGeometry height="90" width="200" x="-80" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-50" parent="zdidwKG5aRIk5w6GMzkh-45" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;" value="&lt;div&gt;official chromadb image&lt;/div&gt;&lt;div&gt;stores our vectors, embedding created from external knowledge&lt;/div&gt;port: 8000" vertex="1">
+          <mxGeometry height="70" width="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-60" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="360" width="200" x="1611" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-61" parent="zdidwKG5aRIk5w6GMzkh-60" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Docker.svg;" value="" vertex="1">
+          <mxGeometry height="160" width="195.12" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-62" parent="zdidwKG5aRIk5w6GMzkh-60" style="swimlane;whiteSpace=wrap;html=1;" value="frontend" vertex="1">
+          <mxGeometry height="180" width="200" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-63" parent="zdidwKG5aRIk5w6GMzkh-62" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;using gradio library to provide a chatbot UI &lt;br&gt;forwards user&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;queries from UI to backend&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;backend returns answer which is returned to use&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;port: 7860&lt;br&gt;access to chatbot: http://localhost:7860&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-68" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="431" width="200" x="1853" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-69" parent="zdidwKG5aRIk5w6GMzkh-68" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Docker.svg;" value="" vertex="1">
+          <mxGeometry height="152" width="185.364" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-70" parent="zdidwKG5aRIk5w6GMzkh-68" style="swimlane;whiteSpace=wrap;html=1;" value="backend" vertex="1">
+          <mxGeometry height="260" width="200" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-71" parent="zdidwKG5aRIk5w6GMzkh-70" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;" value="&lt;div&gt;storeData() creates embeddings using the ollama model, adds metadata and stores them in the chromadb&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;creates FastApi app, provides &quot;/chat&quot;&lt;/div&gt;&lt;div&gt;gets external knowledge from chromadb by calling retriever.retrieve_context() and attaches additional metadata and context about it&lt;br&gt;answer_generator.generate_answer() combines context and query to call ollama container for generating an answer&amp;nbsp;&lt;/div&gt;&lt;div&gt;port:8001&lt;/div&gt;" vertex="1">
+          <mxGeometry height="241" width="200" y="19" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-76" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-122" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-123" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-118">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2198" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-124" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-44">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2420" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eEPSJXXSlW-ybTKWc-xX-7" connectable="0" parent="zdidwKG5aRIk5w6GMzkh-124" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rotation=0;" value="Accesses it through internal&lt;div&gt;Docker network using:&lt;br&gt;http://localhost:8000&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6467" y="-3" as="geometry">
+            <mxPoint x="73" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eEPSJXXSlW-ybTKWc-xX-1" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-136">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eEPSJXXSlW-ybTKWc-xX-2" connectable="0" parent="eEPSJXXSlW-ybTKWc-xX-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="executed once for pre-processing specific files&lt;div&gt;before running the application&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.3489" y="1" as="geometry">
+            <mxPoint x="-1" y="18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-74" parent="1" style="html=1;whiteSpace=wrap;" value="cmke-ws2025-group9" vertex="1">
+          <mxGeometry height="50" width="133" x="1879.18" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-100" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.011;entryY=0.373;entryDx=0;entryDy=0;entryPerimeter=0;" target="zdidwKG5aRIk5w6GMzkh-96">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1690" y="675.04" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-101" connectable="0" parent="zdidwKG5aRIk5w6GMzkh-100" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rotation=-90;" value="calls chat() through port:8001" vertex="1">
+          <mxGeometry relative="1" x="-0.0135" y="-3" as="geometry">
+            <mxPoint x="-3" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-88" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="chatbot.py" vertex="1">
+          <mxGeometry height="80" width="200" x="1611" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-91" parent="zdidwKG5aRIk5w6GMzkh-88" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ __main__()&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;gradio.ChatInterface()&lt;br&gt;&lt;/div&gt;+ chat_with_backend()" vertex="1">
+          <mxGeometry height="54" width="200" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="eEPSJXXSlW-ybTKWc-xX-8" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-112">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-96" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=37;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;app.py" vertex="1">
+          <mxGeometry height="70" width="200" x="1858" y="654" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-97" parent="zdidwKG5aRIk5w6GMzkh-96" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ chat(ChatRequest)" vertex="1">
+          <mxGeometry height="33" width="200" y="37" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-107" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="retriever.py" vertex="1">
+          <mxGeometry height="130" width="210.5" x="1853" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-108" parent="zdidwKG5aRIk5w6GMzkh-107" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ vector_store: Chroma()" vertex="1">
+          <mxGeometry height="26" width="210.5" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-109" parent="zdidwKG5aRIk5w6GMzkh-107" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="210.5" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-110" parent="zdidwKG5aRIk5w6GMzkh-107" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ retrieve_context(query, hostory)&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Chroma()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="210.5" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-116" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-112" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="zdidwKG5aRIk5w6GMzkh-107">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-112" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="answer_generator.py" vertex="1">
+          <mxGeometry height="180" width="210.5" x="1853" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-113" parent="zdidwKG5aRIk5w6GMzkh-112" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ llm: ChatOllama()" vertex="1">
+          <mxGeometry height="26" width="210.5" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-114" parent="zdidwKG5aRIk5w6GMzkh-112" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="210.5" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-115" parent="zdidwKG5aRIk5w6GMzkh-112" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ generate_answer(query, history)&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;retriever.generate_context(query)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;-&amp;gt; Gets query context from &lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;chromadb&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;chain.invoke(context, query)&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;-&amp;gt; Uses llm to generate answer&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210.5" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-117" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="360" width="200" x="2150" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-118" parent="zdidwKG5aRIk5w6GMzkh-117" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Docker.svg;" value="" vertex="1">
+          <mxGeometry height="160" width="195.12" x="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-119" parent="zdidwKG5aRIk5w6GMzkh-117" style="swimlane;whiteSpace=wrap;html=1;" value="ollama" vertex="1">
+          <mxGeometry height="80" width="200" x="-50" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-120" parent="zdidwKG5aRIk5w6GMzkh-119" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;" value="&lt;div&gt;official ollama image, the ollama3.2:1b model&lt;/div&gt;&lt;div&gt;port: 11434&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-121" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-119">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eEPSJXXSlW-ybTKWc-xX-4" connectable="0" parent="zdidwKG5aRIk5w6GMzkh-121" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rotation=-90;" value="http://ollama:11434" vertex="1">
+          <mxGeometry relative="1" x="0.2874" y="2" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-126" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-110" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eEPSJXXSlW-ybTKWc-xX-5" connectable="0" parent="zdidwKG5aRIk5w6GMzkh-126" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rotation=0;" value="Accesses it through internal&lt;div&gt;Docker network using:&lt;br&gt;http://localhost:8000&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5524" y="-1" as="geometry">
+            <mxPoint x="72" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-132" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-130">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-128" parent="1" style="shape=umlActor;verticalLabelPosition=top;verticalAlign=bottom;html=1;outlineConnect=0;labelPosition=center;align=center;" value="User" vertex="1">
+          <mxGeometry height="60" width="30" x="1511" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-131" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-130" parent="1" style="html=1;whiteSpace=wrap;" value="Accesses UI through Gradio Server http://localhost:7860" vertex="1">
+          <mxGeometry height="58" width="120" x="1466" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-133" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="360" width="200" x="1845.68" y="-240" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-134" parent="zdidwKG5aRIk5w6GMzkh-133" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Docker.svg;" value="" vertex="1">
+          <mxGeometry height="160" width="195.12" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-135" parent="zdidwKG5aRIk5w6GMzkh-133" style="swimlane;whiteSpace=wrap;html=1;" value="data_structuring_readable" vertex="1">
+          <mxGeometry height="60" width="200" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zdidwKG5aRIk5w6GMzkh-136" parent="zdidwKG5aRIk5w6GMzkh-135" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;rounded=0;" value="&lt;div&gt;re-formats structured data to improve machine readability&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="eEPSJXXSlW-ybTKWc-xX-3" edge="1" parent="1" source="zdidwKG5aRIk5w6GMzkh-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zdidwKG5aRIk5w6GMzkh-44">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2390" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eEPSJXXSlW-ybTKWc-xX-6" connectable="0" parent="eEPSJXXSlW-ybTKWc-xX-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rotation=0;" value="Accesses it through internal&lt;div&gt;Docker network using:&lt;br&gt;http://localhost:8000&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.7774" y="3" as="geometry">
+            <mxPoint x="152" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
